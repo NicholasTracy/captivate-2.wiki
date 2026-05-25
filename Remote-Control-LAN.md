@@ -13,7 +13,10 @@ Optional **browser UI** for phones and tablets on the same network as the show c
 
 1. Join the same Wi‑Fi / LAN.  
 2. Open the URL in Chrome or another modern browser.  
-3. Enter the **PIN**.  
+3. Enter the **PIN**.
+
+![Remote control sign-in on a phone or tablet](Captivate_Remote_Login.png)
+
 4. Use **Scenes & modulation** or **DMX mixer** tabs; open **Connections** from the remote status bar for status.
 
 ## What works on remote

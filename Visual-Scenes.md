@@ -2,6 +2,8 @@
 
 Visuals are managed from the **Video** sidebar page (visualizer / video workflow).
 
+![Visualizer editor in Captivate 2](Captivate_Visualizer.png)
+
 ## Visual scenes list
 
 Like light scenes, you build a bank of **visual scenes** and switch the active one during a show. Visual scenes can include:
@@ -25,6 +27,8 @@ The visual scene column includes **transition** controls (when multiple visual s
 Use the status bar **pop-out** icon on the Video page to open the visualizer in a second window for projection or a secondary monitor.
 
 ## Streaming / NDI
+
+![Visualizer streaming and output settings](Captivate_Visualizer_Streaming.png)
 
 Advanced output (FFmpeg stream, NDI) is configured from streaming-related UI in the visualizer workflow. Install optional **NDI runtime** in `assets/ndi-runtime/` or system-wide if you use NDI out. See project docs in the repo for streaming diagnostics.
 

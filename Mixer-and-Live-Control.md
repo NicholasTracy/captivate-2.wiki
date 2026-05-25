@@ -2,6 +2,8 @@
 
 ## Mixer page
 
+![DMX mixer — per-channel control for the active universe](Captivate_DMX_Mixer.png)
+
 The **Mixer** shows raw **DMX channels** for the selected **universe** — useful for:
 
 - Verifying output reaches a fixture  

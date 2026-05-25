@@ -10,7 +10,7 @@
 
 | Step | Where | What to do |
 |------|--------|------------|
-| 1 | **Connections** (status bar ethernet icon) | Enable your **USB DMX** adapter and set **universe count** |
+| 1 | **Connections** (status bar ethernet icon) | Enable your **USB DMX** adapter and set **universe count** (see [Connections](Connections)) |
 | 2 | **Universe** (sidebar) | Add **fixture types** ([online library](Community-Fixture-Library) or custom) and place **fixtures** on the stage |
 | 3 | **Modulation** (sidebar) | Pick a **light scene**, assign **groups** to **splits**, adjust parameters |
 | 4 | Status bar | Press **Play**, raise **Master**, confirm **dmx** indicator is green |

@@ -27,7 +27,11 @@ Use the split list to add splits and assign fixture **groups** to each split.
 
 ## Connections overlay
 
-Open via the **ethernet icon** on the status bar. Sections:
+Open via the **ethernet icon** on the status bar.
+
+![Connections dialog](Captivate_Connections_Dialog.png)
+
+Sections:
 
 - **DMX** — USB adapters, universe assignment per device, USB Pro protocol toggle for clones  
 - **Art-Net** — IP per universe  

@@ -2,6 +2,8 @@
 
 ## Light scenes
 
+![Light scenes, splits, and modulation pads](Captivate_Lighting_Scenes.png)
+
 A **light scene** is a stored look: color, position, strobes, mover behavior, etc. Scenes are listed on the **Modulation** page (left column).
 
 - Click a scene to make it **active**.  

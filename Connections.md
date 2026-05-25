@@ -2,6 +2,8 @@
 
 Open **Connections** from the status bar (ethernet icon).
 
+![Connections dialog](Captivate_Connections_Dialog.png)
+
 ## DMX (USB)
 
 Captivate lists compatible **FTDI USB DMX** interfaces (product id `6001`, typical Enttec/Open DMX family and many clones).
@@ -10,6 +12,8 @@ Captivate lists compatible **FTDI USB DMX** interfaces (product id `6001`, typic
 2. In **DMX**, click your device row to **enable** it (border = enabled).  
 3. Set **Universe** for that adapter (which universe number it outputs).  
 4. Confirm the status bar **dmx** square is **green** (not just amber).
+
+![Connections with DMX and MIDI devices enabled](Captivate_Connections_With_Devices.png)
 
 ### Status dot on the device row
 
@@ -26,6 +30,8 @@ Enable **USB Pro protocol** for adapters that use Enttec USB Pro framing but do 
 ### Open DMX refresh rate
 
 When an Open DMX device is present, adjust **Open DMX refresh rate** (Hz) if you need smoother or lighter USB traffic.
+
+![DMX settings — universe count, refresh rate, and related options](Captivate_DMX_Settings.png)
 
 ## Art-Net
 
@@ -49,6 +55,12 @@ Enable Link in **Connections** to sync tempo and phase with other Link apps. The
 ## Universe count
 
 **Universe count** sets how many universes are available for routing, Art-Net rows, and mixer navigation. Should be ≥ the highest universe used by any fixture.
+
+## WLED
+
+Discover and control **WLED** LED controllers on your network from Connections. Enable a controller, set its universe mapping, and use it alongside your DMX rig.
+
+![WLED controllers in Connections](Captivate_WLED.png)
 
 ## Remote control
 
