@@ -20,6 +20,5 @@ Once configured, WLED output follows the same **light scenes**, **splits**, and 
 
 - Keep the WLED controller on the same LAN as the show computer for reliable discovery.  
 - Confirm the controller’s LED count and segment layout in the WLED app before mapping channels in Captivate.  
-- Universe and channel mapping must not overlap other fixtures on the same universe unless intentional.
 
 Related: [DMX setup](DMX-Setup) for universes and addressing, [Connections](Connections) for USB DMX and Art-Net output.
