@@ -6,7 +6,7 @@ Captivate 2 uses a **sidebar** for main pages and a **status bar** for transport
 
 | Page | Purpose |
 |------|---------|
-| **Universe** | Fixture types, fixture library, placing fixtures on the stage map, per-universe addressing |
+| **Universe** | Fixture types, fixture library, online fixture search, placing fixtures on the stage map, per-universe addressing |
 | **Movers** | Pan/tilt and mover-specific controls (shown when movers exist in the rig) |
 | **Modulation** | Light scenes, modulators (LFOs, etc.), **splits** and per-split parameters |
 | **Video** | Visual scenes and built-in visualizer editor (opens visualizer workflow) |

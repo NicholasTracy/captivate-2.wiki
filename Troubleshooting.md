@@ -63,6 +63,28 @@ Open the **audio** menu on the status bar:
 - Use the exact URL and PIN from Connections  
 - Remote server must be **enabled** on the show PC  
 
+## Community fixture library
+
+### Cannot find a fixture online
+
+- In **Search For Fixture Online**, set **Source** to **Captivate Community Library** (not only QLC+ or OFL).  
+- Use the manufacturer list and model search; new submissions appear after maintainers publish them.  
+- Try **Refresh** if you recently heard a fixture was added.
+
+### Submit to Library fails or only opens the browser
+
+1. Confirm **Manufacturer** and **Fixture Name** are filled in on the fixture.  
+2. For GitHub sign-in: enter the code Captivate copied when the browser opens.  
+3. Click **OK** in Captivate only **after** you authorize on GitHub.  
+4. If the browser form opens instead: paste JSON into **Fixture JSON**, match manufacturer/model fields, submit.  
+5. See [Community fixture library](Community-Fixture-Library) for the full flow.
+
+### Import from online source errors
+
+- Check your internet connection.  
+- GitHub may rate-limit heavy browsing; wait a moment and tap **Refresh**.  
+- QLC+ / OFL files are converted on import; some exotic channel layouts may need manual edits after import.
+
 ## Build / developer issues
 
 See the [README](https://github.com/NicholasTracy/captivate-2/blob/Main/README.md): Node 25.9+, Python for native modules, VS 2022 on Windows, Linux dev packages for CI.

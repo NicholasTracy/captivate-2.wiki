@@ -14,6 +14,7 @@
 - [Mixer & live control](Mixer-and-Live-Control)
 
 ### More
+- [Community fixture library](Community-Fixture-Library)
 - [Saving projects](Saving-Projects)
 - [Remote control (LAN)](Remote-Control-LAN)
 - [Troubleshooting](Troubleshooting)

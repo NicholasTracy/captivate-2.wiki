@@ -12,9 +12,14 @@
 
 ### 1. Fixture types
 
-- Open **Universe**.  
-- Add or import fixture types from the **fixture library** (built-in database + your custom types).  
+- Open **Universe** (fixtures list on the left).  
+- **Add** (+) to create a type, **import from file**, or **Search For Fixture Online**:
+  - **Captivate Community Library** — native Captivate definitions (manufacturer → model)
+  - **QLC+ Fixture Library** — import from the QLC+ project on GitHub
+  - **Open Fixture Library** — import OFL JSON definitions
 - Edit a type to define channels (dimmer, RGB, pan/tilt, gobo, etc.), sub-fixtures, and optional 3D/emitter layout.
+
+To share a fixture you built with others, see [Community fixture library](Community-Fixture-Library).
 
 ### 2. Place fixtures
 

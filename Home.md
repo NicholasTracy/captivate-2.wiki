@@ -21,8 +21,9 @@ Installers for Windows, macOS, and Linux: [Latest release](https://github.com/Ni
 
 ## Optional features
 
+- [Community fixture library](Community-Fixture-Library) — browse and share fixture definitions online  
 - [Remote control (LAN)](Remote-Control-LAN) — phone/tablet UI on the same network  
-- [Troubleshooting](Troubleshooting) — DMX indicator, audio, build issues  
+- [Troubleshooting](Troubleshooting) — DMX indicator, audio, fixture library  
 
 ## Community
 

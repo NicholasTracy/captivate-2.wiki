@@ -20,9 +20,21 @@ The save dialog may offer choices such as:
 
 Use embedded fixture types when moving the file to another machine without the same library path.
 
-## Fixture library
+## Fixture library (Universe page)
 
-Fixture types can be exported/imported via the fixture library workflow on the **Universe** page (separate from a full project save). Useful for sharing rig definitions between projects.
+On the **Universe** page, the **Fixtures** header has tools separate from a full project save:
+
+| Button | Purpose |
+|--------|---------|
+| **Load DB** | Import fixture types from your default saved library file (or pick a file) |
+| **Save DB** | Write all fixture types in this project to your default library file |
+
+Per fixture (while editing a type):
+
+- **Export Fixture** — save one definition to a file  
+- **Share to Library…** — submit to the [community fixture library](Community-Fixture-Library) (no git required)
+
+To download types others have shared, use **Add** → **Search For Fixture Online** (Captivate Community Library, QLC+, or Open Fixture Library).
 
 ## Autosave
 
@@ -30,7 +42,7 @@ Captivate may write autosave files in the background during editing. Treat manua
 
 ## Compatibility
 
-Older save formats may be rejected on load with a compatibility message. In that case, start a new project and re-import fixture definitions from the library export.
+Older save formats may be rejected on load with a compatibility message. In that case, start a new project and re-import fixture definitions (**Load DB**, **Import From File**, or **Search For Fixture Online**).
 
 ## New project
 
