@@ -8,6 +8,12 @@
 - **Stage** — 2D map where you place fixtures for position-based effects (X/Y/Z windows, spatial modulation).  
 - **Group** — tag on fixtures used by **splits** to decide which lights a scene layer affects.
 
+## Universe page
+
+Open **Universe** from the sidebar to manage fixture types, place fixtures on the stage, and set addresses.
+
+![DMX setup — fixture types, stage layout, and addressing](Captivate_DMX_Settings.png)
+
 ## Universe page workflow
 
 ### 1. Fixture types

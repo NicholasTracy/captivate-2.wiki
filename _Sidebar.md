@@ -7,6 +7,7 @@
 - [Connections](Connections)
 
 ### Show control
+- [WLED](WLED)
 - [Light scenes & splits](Light-Scenes-and-Splits)
 - [Modulation](Modulation)
 - [Visual scenes](Visual-Scenes)

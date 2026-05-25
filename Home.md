@@ -21,6 +21,7 @@ Installers for Windows, macOS, and Linux: [Latest release](https://github.com/Ni
 
 ## Optional features
 
+- [WLED](WLED) — network LED controllers on the LED page  
 - [Community fixture library](Community-Fixture-Library) — browse and share fixture definitions online  
 - [Remote control (LAN)](Remote-Control-LAN) — phone/tablet UI on the same network  
 - [Troubleshooting](Troubleshooting) — DMX indicator, audio, fixture library  

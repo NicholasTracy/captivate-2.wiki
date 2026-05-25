@@ -12,7 +12,7 @@ Captivate 2 uses a **sidebar** for main pages and a **status bar** for transport
 | **Video** | Visual scenes and built-in visualizer editor (opens visualizer workflow) |
 | **Mixer** | Raw DMX channel view and manual overrides per universe |
 | **Atmospherics** | Fog/haze-style fixture triggers (when atmos-capable fixtures exist) |
-| **LED** | LED strip layout (optional; enable from the menu if needed) |
+| **LED** | WLED and LED strip layout (optional; enable from the menu — see [WLED](WLED)) |
 
 **Lighting 3D** and **Laser** open in separate windows from the menu / extras, not as primary sidebar tabs on all setups.
 

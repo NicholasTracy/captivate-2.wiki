@@ -31,8 +31,6 @@ Enable **USB Pro protocol** for adapters that use Enttec USB Pro framing but do 
 
 When an Open DMX device is present, adjust **Open DMX refresh rate** (Hz) if you need smoother or lighter USB traffic.
 
-![DMX settings — universe count, refresh rate, and related options](Captivate_DMX_Settings.png)
-
 ## Art-Net
 
 For Ethernet nodes:
@@ -55,12 +53,6 @@ Enable Link in **Connections** to sync tempo and phase with other Link apps. The
 ## Universe count
 
 **Universe count** sets how many universes are available for routing, Art-Net rows, and mixer navigation. Should be ≥ the highest universe used by any fixture.
-
-## WLED
-
-Discover and control **WLED** LED controllers on your network from Connections. Enable a controller, set its universe mapping, and use it alongside your DMX rig.
-
-![WLED controllers in Connections](Captivate_WLED.png)
 
 ## Remote control
 
