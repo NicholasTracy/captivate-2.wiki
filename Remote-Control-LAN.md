@@ -42,5 +42,3 @@ Audio **capture** runs on the show computer; remotes see levels and can adjust s
 - Intended for **trusted local networks** only.  
 - Use a strong PIN; regenerate if shared widely.  
 - Allow inbound TCP on the chosen port (default **8765**) through the firewall if clients cannot connect.
-
-Full technical notes: [docs/remote-control.md](https://github.com/NicholasTracy/captivate-2/blob/Main/docs/remote-control.md) in the repository.
