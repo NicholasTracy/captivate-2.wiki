@@ -6,49 +6,72 @@ Captivate 2 uses a **sidebar** for main pages and a **status bar** for transport
 
 | Page | Purpose |
 |------|---------|
-| **Universe** | Fixture types, fixture library, online fixture search, placing fixtures on the stage map, per-universe addressing |
-| **Movers** | Pan/tilt and mover-specific controls (shown when movers exist in the rig) |
-| **Modulation** | Light scenes, modulators (LFOs, etc.), **splits** and per-split parameters |
-| **Video** | Visual scenes and built-in visualizer editor (opens visualizer workflow) |
+| **Universe** | Fixture types, library, online search, stage map, addressing |
+| **Movers** | Pan/tilt and mover controls (when movers exist) |
+| **Modulation** | Light scenes, motion effects, **splits** and parameters |
+| **Video** | Visual scenes and visualizer editor |
 | **Mixer** | Raw DMX channel view and manual overrides per universe |
-| **Atmospherics** | Fog/haze-style fixture triggers (when atmos-capable fixtures exist) |
-| **LED** | WLED and LED strip layout (optional; enable from the menu — see [WLED](WLED)) |
+| **Atmospherics** | Fog/haze-style triggers (when supported fixtures exist) |
+| **LED** | WLED and LED strips (enable from the menu — see [WLED](WLED)) |
 
-**Lighting 3D** and **Laser** open in separate windows from the menu / extras, not as primary sidebar tabs on all setups.
+**Lighting 3D** and **Laser** open from the menu in separate windows. See [3D lighting preview](3D-Lighting-Preview).
+
+## Status bar
+
+Left to right (typical layout):
+
+| Area | Purpose |
+|------|---------|
+| **Save / Load** | Quick access to project files |
+| **Play / Stop** | Show clock — motion runs while playing |
+| **Tap / BPM / Beat meter** | Tempo and beat position |
+| **Audio** (music note) | Input device, gain, beat clock, energy — [Audio input](Audio-Input) |
+| **Link** | Ableton Link on/off and peer count |
+| **Master / Blackout** | Whole-show intensity and emergency blackout |
+| **Connections** (ethernet) | DMX, Art-Net, MIDI, Link settings |
+| **MIDI map** (piano) | Assign MIDI controls |
+| **Indicators** | **dmx**, **midi**, **link** status squares |
+
+## File menu
+
+| Item | Purpose |
+|------|---------|
+| **New Project…** | Start a named show with optional template |
+| **Open…** / **Recent Projects** | Open saved `.cap` projects |
+| **Save** / **Save As…** | Save project and sibling `.cfx` library |
+| **Autosave** toggle | Background saves while editing |
+
+See [Saving projects](Saving-Projects).
 
 ## Modulation page layout
 
-The **Modulation** page is split vertically:
+- **Left** — Light scene list, **auto scene** controls, scene energy bars.  
+- **Right** — Motion effects at the top, **Splits** below with parameter pads for the selected split.
 
-- **Left** — Light scene list, **auto scene** controls, scene energy ordering tools.  
-- **Right** — Modulators at the top, **Splits** list below with parameter pads/sliders for the selected split.
-
-Use the split list to add splits and assign fixture **groups** to each split.
+Help buttons (**?**) on many sections open short how-to popovers.
 
 ## Connections overlay
 
 Open via the **ethernet icon** on the status bar.
 
-![Connections dialog](Captivate_Connections_Dialog.png)
-
-Sections:
-
-- **DMX** — USB adapters, universe assignment per device, USB Pro protocol toggle for clones  
-- **Art-Net** — IP per universe  
-- **MIDI** — enable inputs, optional MIDI clock → BPM  
-- **Ableton Link** — tempo/phase sync  
-- **Remote control (LAN)** — optional browser UI  
+Sections: **DMX**, **Art-Net**, **MIDI**, **Ableton Link**, **Remote control**. See [Connections](Connections).
 
 ## MIDI mapping mode
 
-**Piano icon** on the status bar toggles **MIDI mapping mode** (requires at least one enabled MIDI device). Controls show green overlays; click a control, then move a knob or press a note to assign.
+**Piano icon** toggles **MIDI mapping mode** (needs at least one enabled MIDI device). Controls show green overlays; click a control, then move a knob or press a note to assign.
 
 See [MIDI and keyboard](MIDI-and-Keyboard).
 
-## Tooltips
+## Stopped vs playing
 
-Many controls use **hover tooltips** (MUI). If a control has both a short label and a longer explanation, hover to read it.
+While **stopped**, motion and auto scene freeze, but you can still:
+
+- Use the **mixer** and manual overrides  
+- Edit fixtures, scenes, and mappings  
+- See **audio** meters and connection status  
+
+Press **Play** to run the show clock again from the same position.
 
 ## Bottom status messages
 
-The bottom strip rotates **warnings** (blackout, emergency stop, stopped transport, low master) and general status. Click to open the status log when messages are present.
+The bottom strip shows warnings (blackout, low master, etc.) and general status. Click to open the status log when messages are present.

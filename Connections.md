@@ -36,23 +36,43 @@ When an Open DMX device is present, adjust **Open DMX refresh rate** (Hz) if you
 For Ethernet nodes:
 
 1. Set **Universe count** if you use more than one universe.  
-2. Under **Art-Net**, enter the target **IP per universe** (or legacy single IP if shown).  
-3. Art-Net sends in parallel with USB; route universes so the same channel is not driven twice unintentionally.
+2. Under **Art-Net**, enter the target **IP per universe**.  
+3. Art-Net sends in parallel with USB — route universes so the same channel is not driven twice by mistake.
 
 ## MIDI
 
 1. Connect MIDI interfaces; devices appear under **MIDI**.  
 2. Click a device to **enable** it.  
-3. Optional: **MIDI clock → BPM** follows timing clock (`0xF8`) from enabled inputs.  
-4. Use [MIDI and keyboard](MIDI-and-Keyboard) to assign controls.
+3. Optional: **Drive BPM from MIDI clock** — master tempo follows MIDI timing clock from enabled inputs.  
+4. Use [MIDI and keyboard](MIDI-and-Keyboard) to assign knobs and buttons to controls.
+
+**Note:** MIDI clock and **audio beat clock** cannot both be on. Enabling one turns the other off.
 
 ## Ableton Link
 
-Enable Link in **Connections** to sync tempo and phase with other Link apps. The **link** indicator turns green when Link is on.
+Turn **Ableton Link** on to share **tempo and beat position** with other Link apps on the same network (Ableton Live, other Link-enabled tools).
+
+- The **link** indicator on the status bar turns green when Link is on.  
+- The Link button in the status bar shows whether Link is on and how many other apps are connected.  
+- Optional **start/stop sync** shares play and stop with Link peers when enabled.
+
+When Link is off, Captivate still runs its own internal clock — Link is not required for shows.
+
+### Tempo priority (what drives BPM)
+
+Captivate keeps one master clock. These sources can **set** the tempo:
+
+| Priority | Source | When |
+|----------|--------|------|
+| 1 | **MIDI clock** | “Drive BPM from MIDI clock” is on and clock is arriving |
+| 2 | **Audio beat clock** | On in the audio menu, with beats detected |
+| 3 | **Link peers / manual** | Link session tempo, BPM slider, or tap tempo |
+
+See [Audio input](Audio-Input) for beat clock and energy settings.
 
 ## Universe count
 
-**Universe count** sets how many universes are available for routing, Art-Net rows, and mixer navigation. Should be ≥ the highest universe used by any fixture.
+**Universe count** sets how many universes are available for routing, Art-Net rows, and mixer navigation. Set it to at least the highest universe number used by any fixture.
 
 ## Remote control
 

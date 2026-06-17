@@ -1,6 +1,6 @@
 # Captivate 2 Wiki
 
-Captivate 2 is a **visual and lighting synth**: live DMX, visuals, and laser control synchronized to music. This wiki covers day-one setup and the core workflow.
+**Captivate 2** is a visual and lighting synth: live DMX, visuals, and laser control synchronized to music. This wiki covers setup and day-to-day use for **version 1.1.1** and later on the Main branch.
 
 ## Download
 
@@ -8,23 +8,25 @@ Installers for Windows, macOS, and Linux: [Latest release](https://github.com/Ni
 
 ## Quick start
 
-1. [Getting started](Getting-Started) — install, transport, master, blackout  
+1. [Getting started](Getting-Started) — install, play/stop, master, blackout  
 2. [The interface](The-Interface) — sidebar pages and status bar  
-3. [DMX setup](DMX-Setup) — fixtures, universes, stage layout  
-4. [Connections](Connections) — USB DMX, Art-Net, MIDI, Ableton Link  
-5. [Light scenes and splits](Light-Scenes-and-Splits) — scenes, groups, parameters  
-6. [Modulation](Modulation) — LFOs and modulators  
-7. [Visual scenes](Visual-Scenes) — visualizers synced to lighting  
-8. [MIDI and keyboard](MIDI-and-Keyboard) — mapping controls  
-9. [Mixer and live control](Mixer-and-Live-Control) — raw DMX overrides  
-10. [Saving projects](Saving-Projects) — save/load and fixture library  
+3. [Saving projects](Saving-Projects) — project files, autosave, recent shows  
+4. [DMX setup](DMX-Setup) — fixtures, universes, stage layout, 3D models  
+5. [Connections](Connections) — USB DMX, Art-Net, MIDI, Ableton Link  
+6. [Audio input](Audio-Input) — music analysis, beat clock, energy meter  
+7. [Light scenes and splits](Light-Scenes-and-Splits) — scenes, **auto scene**, groups  
+8. [Modulation](Modulation) — motion effects (LFOs)  
+9. [Visual scenes](Visual-Scenes) — visualizers synced to lighting  
+10. [MIDI and keyboard](MIDI-and-Keyboard) — mapping controls  
+11. [Mixer and live control](Mixer-and-Live-Control) — manual DMX overrides  
+12. [3D lighting preview](3D-Lighting-Preview) — live 3D rig view  
 
 ## Optional features
 
 - [WLED](WLED) — network LED controllers on the LED page  
 - [Community fixture library](Community-Fixture-Library) — browse and share fixture definitions online  
 - [Remote control (LAN)](Remote-Control-LAN) — phone/tablet UI on the same network  
-- [Troubleshooting](Troubleshooting) — DMX indicator, audio, fixture library  
+- [Troubleshooting](Troubleshooting) — common fixes  
 
 ## Community
 

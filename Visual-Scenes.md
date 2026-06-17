@@ -1,6 +1,6 @@
 # Visual scenes
 
-Visuals are managed from the **Video** sidebar page (visualizer / video workflow).
+Visuals are managed from the **Video** sidebar page.
 
 ![Visualizer editor in Captivate 2](Captivate_Visualizer.png)
 
@@ -12,26 +12,36 @@ Like light scenes, you build a bank of **visual scenes** and switch the active o
 - **Effects** and compositing  
 - **Media** (images/video) in supported pipelines  
 
+Each scene can be **included or skipped** for auto mode (same disable icon as light scenes).
+
 ## Sync with lighting
 
-Visualizers read parameters from the **active light scene** so color and intensity can stay aligned with DMX without duplicating every setting.
+Visualizers read parameters from the **active light scene** so color and intensity can stay aligned with DMX.
 
 Practical tip: establish the light scene first, then tune visuals to complement it.
 
 ## Visual scene transitions
 
-The visual scene column includes **transition** controls (when multiple visual scenes exist) for crossfade or timed changes between looks.
+When multiple visual scenes exist, use **transition** controls for crossfade or timed changes between looks.
+
+## Auto scene (visual)
+
+Visual scenes have their own **auto** button and beat **period**, separate from light auto scene.
+
+Visual auto always picks **randomly** from included scenes — there is no energy or audio matching for visuals.
+
+Auto scene still requires **Play** to be on.
 
 ## Detached visualizer window
 
-Use the status bar **pop-out** icon on the Video page to open the visualizer in a second window for projection or a secondary monitor.
+Use the status bar **pop-out** icon on the Video page to open the visualizer on a second monitor.
 
 ## Streaming / NDI
 
 ![Visualizer streaming and output settings](Captivate_Visualizer_Streaming.png)
 
-Advanced output (FFmpeg stream, NDI) is configured from streaming-related UI in the visualizer workflow. Install optional **NDI runtime** in `assets/ndi-runtime/` or system-wide if you use NDI out. See project docs in the repo for streaming diagnostics.
+Advanced output (stream, NDI) is configured from streaming settings in the visualizer workflow. Install optional **NDI runtime** if you use NDI out.
 
-## Auto scene (visual)
+## Audio
 
-Visual scenes have their own **auto scene** toggle and period, independent of light auto scene.
+Music-reactive visuals use the same **audio input** as lighting. See [Audio input](Audio-Input).

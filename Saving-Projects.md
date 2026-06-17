@@ -1,49 +1,66 @@
 # Saving projects
 
+## Project files
+
+A show is saved as a **project file** (`.cap`). Your fixture definitions for that show are stored in a **fixture library file** (`.cfx`) **next to** the project with the same name — for example `MyShow.cap` and `MyShow.cfx` in the same folder.
+
+Keep both files together when copying to another computer.
+
+Older `.captivate` saves still open; Captivate migrates them when possible.
+
 ## Save and load
 
-Use the **save** and **load** icons on the status bar.
+| Control | Action |
+|---------|--------|
+| Status bar **save** icon | Save to the current path |
+| **File → Save As…** | Save to a new location |
+| Status bar **load** icon or **File → Open…** | Open a project |
+| **File → Recent Projects** | Open a show you used recently |
 
-A Captivate project file includes:
+The project includes:
 
 - DMX universe layout and fixture types  
-- Light and visual scenes, splits, modulators  
+- Light and visual scenes, splits, motion effects  
 - MIDI/keyboard mappings and connection settings  
 - Mixer state and most app configuration  
 
-## Save options
+## New project
 
-The save dialog may offer choices such as:
+**File → New Project…** walks you through:
 
-- Saving **fixture types** embedded in the project vs referencing library only  
-- Including **GUI/profile** preferences  
-
-Use embedded fixture types when moving the file to another machine without the same library path.
-
-## Fixture library (Universe page)
-
-On the **Universe** page, the **Fixtures** header has tools separate from a full project save:
-
-| Button | Purpose |
-|--------|---------|
-| **Load DB** | Import fixture types from your default saved library file (or pick a file) |
-| **Save DB** | Write all fixture types in this project to your default library file |
-
-Per fixture (while editing a type):
-
-- **Export Fixture** — save one definition to a file  
-- **Share to Library…** — submit to the [community fixture library](Community-Fixture-Library) (no git required)
-
-To download types others have shared, use **Add** → **Search For Fixture Online** (Captivate Community Library, QLC+, or Open Fixture Library).
+1. Choosing a **template** (optional starting scenes)  
+2. Naming the show  
+3. Picking where to save the `.cap` file  
 
 ## Autosave
 
-Captivate may write autosave files in the background during editing. Treat manual **Save** before major shows as the source of truth.
+Captivate writes **autosave** copies in the background while you edit. You can toggle autosave from the **File** menu.
+
+Treat a manual **Save** before a performance as your source of truth. Autosave helps recover from a crash, not replace intentional saves.
+
+## Fixture library (Universe page)
+
+On the **Universe** page, the **Fixtures** header has tools separate from the project file:
+
+| Button | Purpose |
+|--------|---------|
+| **Load DB** | Import fixture types from a library file |
+| **Save DB** | Write fixture types from this project to a library file |
+
+Per fixture type (while editing):
+
+- **Export Fixture** — save one definition to a file  
+- **Share to Library…** — submit to the [community fixture library](Community-Fixture-Library)
+
+To download types others have shared, use **Add** → **Search For Fixture Online**.
+
+## Moving to another computer
+
+1. Copy the `.cap` and `.cfx` files together.  
+2. Install Captivate on the new machine.  
+3. Open the `.cap` file.  
+4. Re-check **Connections** (DMX adapter, Art-Net IPs, MIDI devices).
 
 ## Compatibility
 
-Older save formats may be rejected on load with a compatibility message. In that case, start a new project and re-import fixture definitions (**Load DB**, **Import From File**, or **Search For Fixture Online**).
-
-## New project
-
-Use **New project** from the file menu when you want a clean slate; confirm if prompted about unsaved changes.
+Very old save formats may not load. In that case, start a **New Project** and re-import fixtures (**Load DB**, **Import From File**, or **Search For Fixture Online**).

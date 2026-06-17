@@ -16,45 +16,50 @@
 - Toggle **USB Pro protocol** for Enttec-style clones  
 - On Windows, check Device Manager for the COM port  
 
-The device row in Connections shows a matching **green dot** when the port is actually open.
-
 ## No light output but scenes look active
 
 1. **Master** — raise the master slider on the status bar.  
-2. **Play** — transport must be running for many modulated effects.  
-3. **Blackout** — must be off.  
+2. **Blackout** — must be off.  
+3. **Play** — many motion effects need transport playing; mixer and patching still work when stopped.  
 4. **DMX** — indicator green; correct universe on adapter vs fixtures.  
 5. **Addresses** — fixtures on the right universe and channel.  
 6. **Splits** — active scene has splits with correct **groups** assigned.
+
+## Auto scene not changing
+
+- Turn **auto** on in the Modulation page scene header.  
+- Press **Play** — auto scene does not run while stopped.  
+- Include at least **two scenes** (not skipped with the disable icon).  
+- Check the **beat period** number — higher = slower changes.  
+- For **energy** mode: scenes need different **color bar** positions; similar energy = little visible change.  
+- For **audio** mode: turn **Audio mode** on in the audio menu; confirm the level meter moves.
+
+See [Light scenes and splits](Light-Scenes-and-Splits).
+
+## Audio input / energy
+
+Open the **music note** icon on the status bar:
+
+- Select the correct input device  
+- Turn **Audio mode** on  
+- Confirm the meter moves when sound is present  
+- For beat clock: enable **Audio beat clock** (and disable MIDI clock if both were on)
+
+See [Audio input](Audio-Input).
+
+## Ableton Link
+
+- Turn Link on in **Connections** or the status bar **Link** button  
+- **link** indicator should be green when enabled  
+- Other apps must join the same Link session on the network  
+- If Link looks “stuck” off while playing, update to **1.1.1** or later (toggle fix)
 
 ## MIDI mapping does nothing
 
 - Enable MIDI device in **Connections**  
 - Turn on **MIDI mapping mode** (piano icon)  
-- Map on the correct **split** (parameters are per split index)  
+- Map on the correct **split** (parameters are per split)  
 - For notes used as sliders, check hold/toggle mode in the overlay  
-
-## Auto scene not changing
-
-- Enable **auto** on the Modulation page  
-- Press **Play**  
-- Add at least two scenes with different energy levels  
-- Check **period** (beats between changes)  
-- If using audio energy match, enable **audio input** in Connections/audio menu  
-
-## Audio input / energy
-
-Open the **audio** menu on the status bar:
-
-- Select the correct input device  
-- Enable audio analysis if you need beat/energy features  
-- Confirm levels move in the meter when sound is present  
-
-## Ableton Link
-
-- Enable Link in Connections  
-- **link** indicator should be green  
-- Other apps must join the same Link session  
 
 ## Remote tablet cannot connect
 
@@ -67,27 +72,25 @@ Open the **audio** menu on the status bar:
 
 ### Cannot find a fixture online
 
-- In **Search For Fixture Online**, set **Source** to **Captivate Community Library** (not only QLC+ or OFL).  
-- Use the manufacturer list and model search; new submissions appear after maintainers publish them.  
-- Try **Refresh** if you recently heard a fixture was added.
+- In **Search For Fixture Online**, set **Source** to **Captivate Community Library**.  
+- Use manufacturer list and model search.  
+- Try **Refresh** if a fixture was just published.
 
-### Submit to Library fails or only opens the browser
+### Submit to Library fails
 
-1. Confirm **Manufacturer** and **Fixture Name** are filled in on the fixture.  
-2. For GitHub sign-in: enter the code Captivate copied when the browser opens.  
-3. Click **OK** in Captivate only **after** you authorize on GitHub.  
-4. If the browser form opens instead: paste JSON into **Fixture JSON**, match manufacturer/model fields, submit.  
-5. See [Community fixture library](Community-Fixture-Library) for the full flow.
+1. Fill in **Manufacturer** and **Fixture Name**.  
+2. For GitHub sign-in: paste the code Captivate copied when the browser opens.  
+3. Click **OK** in Captivate only **after** authorizing on GitHub.  
 
-### Import from online source errors
+See [Community fixture library](Community-Fixture-Library).
 
-- Check your internet connection.  
-- GitHub may rate-limit heavy browsing; wait a moment and tap **Refresh**.  
-- QLC+ / OFL files are converted on import; some exotic channel layouts may need manual edits after import.
+## Project save / load
 
-## Build / developer issues
+- Keep `.cap` and `.cfx` files in the same folder.  
+- Use **File → Open** for `.cap` projects; legacy `.captivate` may migrate on load.  
+- If load fails, start **New Project** and re-import fixtures.
 
-See the [README](https://github.com/NicholasTracy/captivate-2/blob/Main/README.md): Node 25.9+, Python for native modules, VS 2022 on Windows, Linux dev packages for CI.
+See [Saving projects](Saving-Projects).
 
 ## Get help
 
