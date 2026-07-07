@@ -52,6 +52,27 @@ Expand **Advanced beat detection** if beats are missed or fire too often:
 
 You can also **tap tempo** on the status bar while audio is on to give beat detection a short hint (not saved with the project).
 
+### BPM range lock (optional)
+
+When **audio beat clock** is on (and MIDI clock or Link is **not** driving tempo), a small **range dropdown** appears under the **BPM** label in the status bar, to the left of the tempo readout.
+
+Use it when you know the genre or tempo window of the material being played. Captivate will prefer BPM estimates inside that range and resolve half-time / double-time mistakes toward the locked window.
+
+| Preset | Typical range |
+|--------|----------------|
+| **All** | No lock — full detection range |
+| **Downtempo** | 80–100 BPM |
+| **Hip-hop** | 80–105 BPM |
+| **House** | 118–132 BPM |
+| **Techno** | 125–140 BPM |
+| **DnB** | 168–178 BPM |
+| **Hardstyle** | 148–158 BPM |
+| **Custom** | Your own min/max (see below) |
+
+**Custom:** choose **Custom** from the dropdown, then open **Advanced beat detection** in the audio menu and set **Custom BPM min** and **Custom BPM max**.
+
+This only affects **audio beat clock** detection. It does **not** limit manual BPM, tap tempo, MIDI clock, or Ableton Link.
+
 ## How audio fits with tempo sync
 
 Captivate always keeps time through its internal clock (Ableton Link when enabled). External sources **set** that tempo:
@@ -67,5 +88,6 @@ Beat **timing** nudges from audio onsets only apply when **audio beat clock** is
 - Use a **stereo mix** or dedicated output bus if you want the same mix the audience hears.  
 - For quiet venues, raise gain slowly to avoid clipping.  
 - Auto scene **audio** matching only needs **Audio mode** on — beat clock is separate and optional.
+- If audio beat clock hunts between half-time and double-time, try a **BPM range lock** preset that matches your set.
 
 See also: [Light scenes and splits](Light-Scenes-and-Splits) (auto scene), [Connections](Connections) (MIDI clock), [Troubleshooting](Troubleshooting).
