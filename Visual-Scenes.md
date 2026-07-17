@@ -1,47 +1,55 @@
 # Visual scenes
 
-Visuals are managed from the **Video** sidebar page.
+Visual scenes drive the **on-screen visualizer**—audio-reactive graphics that can stay in sync with your lighting.
 
-![Visualizer editor in Captivate 2](Captivate_Visualizer.png)
+## Open the visualizer
 
-## Visual scenes list
+Click the **Visuals** icon in the **left sidebar** (often pink / video-style). Captivate opens a **separate Video window** (or shows a small proxy with **Open** / **Focus** if the window was closed).
 
-Like light scenes, you build a bank of **visual scenes** and switch the active one during a show. Visual scenes can include:
+![Visualizer](Captivate_Visualizer.png)
 
-- Built-in **visualizers** (audio-reactive graphics)  
-- **Effects** and compositing  
-- **Media** (images/video) in supported pipelines  
+Inside that window you typically find:
 
-Each scene can be **included or skipped** for auto mode (same disable icon as light scenes).
+- A list of **visual scenes**  
+- **Visualizer On / Off**  
+- Scene editor and live preview  
+- Optional projection / mapping tools  
 
-## Sync with lighting
+## Build a visual look
 
-Visualizers read parameters from the **active light scene** so color and intensity can stay aligned with DMX.
+1. Create or select a visual scene in the list.  
+2. Pick a built-in visualizer or effect, and tune its parameters.  
+3. Keep an eye on the live preview while music plays.  
+4. Name scenes clearly so you can switch them mid-show.
 
-Practical tip: establish the light scene first, then tune visuals to complement it.
+Visualizers often pull color / intensity cues from the **active light scene**, so it helps to get lighting roughly right first ([Light scenes and splits](Light-Scenes-and-Splits)).
 
-## Visual scene transitions
+## Auto visual scenes
 
-When multiple visual scenes exist, use **transition** controls for crossfade or timed changes between looks.
+Visual scenes have their own **auto** control and beat **period**, separate from light auto scene.
 
-## Auto scene (visual)
+- Auto picks **randomly** among included visual scenes (no energy matching for visuals).  
+- Transport must be **Play**ing for auto to advance.  
+- Use the disable / skip control on a scene if you do not want it in the auto pool.
 
-Visual scenes have their own **auto** button and beat **period**, separate from light auto scene.
+## Second monitor
 
-Visual auto always picks **randomly** from included scenes — there is no energy or audio matching for visuals.
+Use the **pop-out / open viewport** control in the visualizer workflow to put the live image on another display.
 
-Auto scene still requires **Play** to be on.
+## Streaming / NDI (optional)
 
-## Detached visualizer window
+![Visualizer streaming settings](Captivate_Visualizer_Streaming.png)
 
-Use the status bar **pop-out** icon on the Video page to open the visualizer on a second monitor.
-
-## Streaming / NDI
-
-![Visualizer streaming and output settings](Captivate_Visualizer_Streaming.png)
-
-Advanced output (stream, NDI) is configured from streaming settings in the visualizer workflow. Install optional **NDI runtime** if you use NDI out.
+Open **Streaming Settings** in the visualizer window for RTSP / NDI-style output. Install any optional **NDI runtime** your OS needs if you use NDI.
 
 ## Audio
 
-Music-reactive visuals use the same **audio input** as lighting. See [Audio input](Audio-Input).
+Music-reactive visuals use the same [Audio input](Audio-Input) as lighting. If meters do not move, fix audio first.
+
+---
+
+## Next steps
+
+1. [Audio input](Audio-Input) — feed the visualizer real music  
+2. [3D lighting preview](3D-Lighting-Preview) — check the stage look in 3D  
+3. [Mixer and live control](Mixer-and-Live-Control) — back to live DMX checks  

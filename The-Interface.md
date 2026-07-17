@@ -1,77 +1,62 @@
 # The interface
 
-Captivate 2 uses a **sidebar** for main pages and a **status bar** for transport, save/load, and connections. Many pages can open in a **detached window** (pop-out icon on the status bar).
+Captivate’s main window has three big areas: a **left sidebar** of pages, the **center work area**, and a **status bar** along the top (with master / blackout near the edges).
 
-## Sidebar pages
+## Left sidebar (main pages)
 
-| Page | Purpose |
-|------|---------|
-| **Universe** | Fixture types, library, online search, stage map, addressing |
-| **Movers** | Pan/tilt and mover controls (when movers exist) |
-| **Modulation** | Light scenes, motion effects, **splits** and parameters |
-| **Video** | Visual scenes and visualizer editor |
-| **Mixer** | Raw DMX channel view and manual overrides per universe |
-| **Atmospherics** | Fog/haze-style triggers (when supported fixtures exist) |
-| **LED** | WLED and LED strips (enable from the menu — see [WLED](WLED)) |
+A narrow vertical strip of icons on the **far left**. Click an icon to switch the center view. Hover an icon if you are unsure of its name.
 
-**Lighting 3D** and **Laser** open from the menu in separate windows. See [3D lighting preview](3D-Lighting-Preview).
+Typical pages (exact icons can vary slightly by theme):
 
-## Status bar
+| Page | What it is for |
+|------|----------------|
+| **Universe** | Fixture types, patch addresses, stage layout |
+| **Light Scenes** | Looks, splits, groups, scene list |
+| **Movers** | Moving-head calibration and follow tools (only if you have movers patched) |
+| **Atmospherics** | Fog / haze / FX fixtures (only if those fixtures are patched) |
+| **Mixer** | Raw DMX channel faders for the active universe |
+| **LED** | WLED / LED layouts — enable with **Extras → Enable WLED Feature** if hidden |
+| **3D / Video / Laser** | Open as **separate windows** (**Extras** menu or Visuals sidebar) |
 
-Left to right (typical layout):
+If a page is missing from the sidebar, Captivate is usually hiding it because nothing in your patch needs it yet (for example no movers → no Movers page).
 
-| Area | Purpose |
-|------|---------|
-| **Save / Load** | Quick access to project files |
-| **Play / Stop** | Show clock — motion runs while playing |
-| **Tap / BPM / Beat meter** | Tempo and beat position |
-| **Audio** (music note) | Input device, gain, beat clock, energy — [Audio input](Audio-Input) |
-| **Link** | Ableton Link on/off and peer count |
-| **Master / Blackout** | Whole-show intensity and emergency blackout |
-| **Connections** (ethernet) | DMX, Art-Net, MIDI, Link settings |
-| **MIDI map** (piano) | Assign MIDI controls |
-| **Indicators** | **dmx**, **midi**, **link** status squares |
+## Center work area
 
-## File menu
+This is the large middle region. Its contents change with the sidebar page—scene lists, LFO graphs, fixture grids, mixer faders, and so on.
 
-| Item | Purpose |
-|------|---------|
-| **New Project…** | Start a named show with optional template |
-| **Open…** / **Recent Projects** | Open saved `.cap` projects |
-| **Save** / **Save As…** | Save project and sibling `.cfx` library |
-| **Autosave** toggle | Background saves while editing |
+## Status bar (top)
 
-See [Saving projects](Saving-Projects).
+See [Getting started](Getting-Started#what-the-status-bar-is-for) for transport, master, and indicators.
 
-## Modulation page layout
+Useful icons on the **right** of the status bar:
 
-- **Left** — Light scene list, **auto scene** controls, scene energy bars.  
-- **Right** — Motion effects at the top, **Splits** below with parameter pads for the selected split.
+- **Connections** — DMX, Art-Net, MIDI, Ableton Link, remote server  
+- **Settings / About** — app preferences and version info  
 
-Help buttons (**?**) on many sections open short how-to popovers.
+## Pop-out windows
 
-## Connections overlay
+Many views can open in their own window (useful on a second monitor):
 
-Open via the **ethernet icon** on the status bar.
+- Visualizer / video  
+- Lighting 3D preview  
+- Laser editor  
+- Sometimes mixer or other pages via the UI’s open / expand controls  
 
-Sections: **DMX**, **Art-Net**, **MIDI**, **Ableton Link**, **Remote control**. See [Connections](Connections).
+Look for an **expand / open in window** control near the page title or in the status area. Closing a pop-out does not quit Captivate.
 
-## MIDI mapping mode
+## Dialogs you will see often
 
-**Piano icon** toggles **MIDI mapping mode** (needs at least one enabled MIDI device). Controls show green overlays; click a control, then move a knob or press a note to assign.
+| Dialog | How you open it | What it contains |
+|--------|-----------------|------------------|
+| **Connections** | Status bar network icon | USB DMX, Art-Net, MIDI, Link, remote |
+| **New / Load Project** | **File** menu | Create or open a show; load lets you choose which sections to apply |
+| **Settings** | Status bar / menu | App preferences |
+| **About** | Menu | Version and system info |
 
-See [MIDI and keyboard](MIDI-and-Keyboard).
+---
 
-## Stopped vs playing
+## Next steps
 
-While **stopped**, motion and auto scene freeze, but you can still:
-
-- Use the **mixer** and manual overrides  
-- Edit fixtures, scenes, and mappings  
-- See **audio** meters and connection status  
-
-Press **Play** to run the show clock again from the same position.
-
-## Bottom status messages
-
-The bottom strip shows warnings (blackout, low master, etc.) and general status. Click to open the status log when messages are present.
+1. [Connections](Connections) — turn on DMX / MIDI / Link  
+2. [DMX setup](DMX-Setup) — patch fixtures  
+3. [Light scenes and splits](Light-Scenes-and-Splits) — build looks  

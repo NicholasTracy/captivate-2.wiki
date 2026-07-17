@@ -1,78 +1,68 @@
 # DMX setup
 
-## Concepts
+This is where you tell Captivate **what lights you have** and **which DMX addresses they use**.
 
-- **Fixture type** — definition of a light (channels, capabilities, optional 3D model). Stored in your project and fixture library.  
-- **Fixture** — one physical light at a DMX **address** on a **universe**.  
-- **Universe** — 512 channels; Captivate supports multiple universes (up to 16 in settings).  
-- **Stage** — 2D map where you place fixtures for position-based effects.  
-- **Group** — tag on fixtures used by **splits** to decide which lights a scene layer affects.  
-- **Segment** — a part of a fixture (e.g. each LED pixel) with its own channels and optional 3D emitters.
-
-## Universe page
-
-Open **Universe** from the sidebar.
+Open the **Universe** page from the **left sidebar** (fixture / grid style icon). The center of the window shows your fixture library, patched fixtures, and stage layout tools.
 
 ![DMX setup — fixture types, stage layout, and addressing](Captivate_DMX_Settings.png)
 
-## Workflow
+## Two ideas: types vs patched fixtures
 
-### 1. Fixture types
+| Term | Meaning |
+|------|---------|
+| **Fixture type** | A definition: channel layout for “Generic RGB”, a specific moving head, etc. |
+| **Patched fixture** | One real (or planned) unit on a universe at a start address, using a type |
 
-- **Add** (+) to create a type, **import from file**, or **Search For Fixture Online**:
-  - **Captivate Community Library** — definitions shared by other users  
-  - **QLC+ Fixture Library** — import from QLC+  
-  - **Open Fixture Library** — import OFL definitions  
+You need at least one type, then one or more patched fixtures.
 
-**Create custom fixture** wizard (recommended for new types):
+## Add fixture types
 
-1. **Basics** — name and manufacturer  
-2. **Channels** — pick a quick layout (dimmer, RGB, mover, etc.) or build your own  
-3. **Segments** — split the fixture into parts if each pixel or zone should be controlled separately  
-4. **Review** — save; optionally open the **3D model** wizard next  
+1. On **Universe**, find the fixture type list / library area (usually a panel listing types you already have).  
+2. Add a type from:
+   - Built-in / local library search  
+   - [Community fixture library](Community-Fixture-Library) (download online)  
+   - Import (QLC+ / Open Fixture Library style files, depending on your build)  
+   - Create / edit a custom type  
 
-To share a fixture you built, see [Community fixture library](Community-Fixture-Library).
+Edit channels carefully: wrong channel order means wrong colors or motion.
 
-### 2. Channels and segments
+## Patch fixtures onto a universe
 
-- **Channels** are what DMX sends (dimmer, red, green, blue, pan, tilt, …).  
-- **Segments** group channels when one physical unit has multiple zones (LED bars, matrix panels, etc.).  
-- Captivate can **suggest segments** when it sees repeated RGB groups.
+1. Choose the **active universe** (universe 1 is fine for small rigs).  
+2. Add a fixture instance and set:
+   - **Start channel** (DMX address)  
+   - **Type**  
+   - Optional **name** and **groups** (for example `Wash`, `Movers`)  
+3. Place it on the **stage** view (2D layout). Position matters for spatial effects and the 3D preview.
 
-### 3. 3D model and emitters (optional)
+Leave gaps between fixtures so channel counts do not overlap.
 
-For the [3D lighting preview](3D-Lighting-Preview), open **3D model & emitters → Setup** on a fixture type:
+## Groups
 
-- Set the fixture body size and orientation.  
-- Place **emitters** where light leaves the fixture.  
-- Use layout tools for rings, grids, and PAR-style discs.
+Groups are labels you attach to fixtures (and sometimes subfixtures). Light scenes use groups so a **split** can say “only Wash” or “only Movers”. Name groups simply and reuse them.
 
-This does not change DMX addressing — it only affects preview and placement aids.
+## Movers, fog, LEDs
 
-### 4. Place fixtures
+| Gear | Where to finish setup |
+|------|------------------------|
+| Moving heads | Patch here, then use [Movers](Movers) |
+| Fog / haze / FX | Patch types with trigger/level channels, then [Atmospherics](Atmospherics) |
+| WLED strips | [WLED](WLED) (LED page—not classic DMX patch) |
 
-- Select a fixture type, click the stage map to add fixtures.  
-- Set **DMX address** and **universe** per fixture.  
-- Assign **groups** (e.g. `front`, `mover`, `led`).
+## Check output
 
-### 5. Multiple universes
+1. [Connections](Connections) — DMX enabled, **dmx** green  
+2. [Mixer and live control](Mixer-and-Live-Control) — nudge a channel  
+3. Or raise a light scene with [Master](Getting-Started) up and **Blackout** off  
 
-- In **Connections → Universe count**, set how many universes you use.  
-- When adding fixtures, choose the correct **universe**.  
-- The **Mixer** page can switch active universe for manual control.
+## 3D models (optional)
 
-## Movers
+Fixture types can include a simple 3D body / emitter layout for the [3D lighting preview](3D-Lighting-Preview). You can ignore this until the patch works.
 
-If you have moving heads:
+---
 
-- Configure pan/tilt ranges and calibration in the fixture type.  
-- Use the **Movers** page for floor bounds, pattern mode, and the pan/tilt pad.  
-- Mover parameters also appear on splits when movers are in the rig.
+## Next steps
 
-## Tips
-
-- **Scenes stay portable** — you program abstract controls (color, position windows), not raw channel numbers.  
-- **Avoid address overlaps** — the universe view helps spot conflicts.  
-- **Name fixtures** — optional display names help in large rigs.
-
-Next: [Connections](Connections) to send DMX, [3D lighting preview](3D-Lighting-Preview), [Light scenes and splits](Light-Scenes-and-Splits).
+1. [Community fixture library](Community-Fixture-Library) — if you still need types  
+2. [Light scenes and splits](Light-Scenes-and-Splits) — program looks  
+3. [Movers](Movers) or [Atmospherics](Atmospherics) — only if those fixtures are in the patch  

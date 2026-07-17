@@ -1,66 +1,69 @@
 # Saving projects
 
-## Project files
+Captivate stores each show as files on disk. Treat them like any other show file: keep copies, and keep the pair together.
 
-A show is saved as a **project file** (`.cap`). Your fixture definitions for that show are stored in a **fixture library file** (`.cfx`) **next to** the project with the same name — for example `MyShow.cap` and `MyShow.cfx` in the same folder.
+## The two files you always need
 
-Keep both files together when copying to another computer.
+When you create or save a project, Captivate writes:
 
-Older `.captivate` saves still open; Captivate migrates them when possible.
+```text
+My Show/
+  main-room.cap    ← the show (scenes, patch, settings…)
+  main-room.cfx    ← the fixture definitions used by that show
+```
 
-## Save and load
+| File | Plain meaning |
+|------|----------------|
+| **`.cap`** | Your project: lights, scenes, mixer state, connection preferences stored with the show, and more |
+| **`.cfx`** | The fixture library for that project (keep it next to the `.cap`) |
 
-| Control | Action |
-|---------|--------|
-| Status bar **save** icon | Save to the current path |
-| **File → Save As…** | Save to a new location |
-| Status bar **load** icon or **File → Open…** | Open a project |
-| **File → Recent Projects** | Open a show you used recently |
+**Always copy both files** when you move a show to another computer or back it up.
 
-The project includes:
+Older `.captivate` / `.captivate-fixtures` files still open. The next save updates them to `.cap` / `.cfx`.
 
-- DMX universe layout and fixture types  
-- Light and visual scenes, splits, motion effects  
-- MIDI/keyboard mappings and connection settings  
-- Mixer state and most app configuration  
+## File menu (what to click)
 
-## New project
+| Menu item | What it does |
+|-----------|----------------|
+| **File → New Project…** | Start a new show. Choose **Empty Project** or **Default Scenes**, then a folder and name. |
+| **File → Load Project…** | Open a `.cap` (or legacy `.captivate`). You can check/uncheck which sections to load so you do not overwrite everything. |
+| **File → Save Project** | Save to the current path |
+| **File → Save Project As…** | Save a copy under a new name/folder |
+| **File → Recent Projects** | Reopen shows you used recently |
+| **File → Autosave** | When on (default), Captivate writes the project about every **15 seconds** while a project path is set |
 
-**File → New Project…** walks you through:
+Manual **Save Project** is a full save of every project section Captivate knows how to store, plus the paired `.cfx`.
 
-1. Choosing a **template** (optional starting scenes)  
-2. Naming the show  
-3. Picking where to save the `.cap` file  
+## What is inside a project (high level)
 
-## Autosave
+- DMX patch and fixture types  
+- Light scenes, splits, modulation  
+- Visual scenes (if you use them)  
+- Mixer state  
+- Connection-related settings saved with the show (including audio preferences)  
+- Laser project data (if you use laser)  
 
-Captivate writes **autosave** copies in the background while you edit. You can toggle autosave from the **File** menu.
+Some things stay on the computer as **app preferences** (theme, recent list, etc.) and are not the whole show file.
 
-Treat a manual **Save** before a performance as your source of truth. Autosave helps recover from a crash, not replace intentional saves.
+## Autosave vs “I never clicked Save”
 
-## Fixture library (Universe page)
-
-On the **Universe** page, the **Fixtures** header has tools separate from the project file:
-
-| Button | Purpose |
-|--------|---------|
-| **Load DB** | Import fixture types from a library file |
-| **Save DB** | Write fixture types from this project to a library file |
-
-Per fixture type (while editing):
-
-- **Export Fixture** — save one definition to a file  
-- **Share to Library…** — submit to the [community fixture library](Community-Fixture-Library)
-
-To download types others have shared, use **Add** → **Search For Fixture Online**.
+- With a project path and **Autosave** on, Captivate keeps updating those `.cap` / `.cfx` files in the background.  
+- If you have not created/loaded a project yet, Captivate may use a **local recovery** snapshot on that machine only—it is not a portable show. Create a real project before a gig.
 
 ## Moving to another computer
 
-1. Copy the `.cap` and `.cfx` files together.  
-2. Install Captivate on the new machine.  
-3. Open the `.cap` file.  
-4. Re-check **Connections** (DMX adapter, Art-Net IPs, MIDI devices).
+1. Copy the `.cap` and matching `.cfx`.  
+2. On the new machine, **File → Load Project…** and select the `.cap`.  
+3. Re-check [Connections](Connections)—USB ports and Art-Net IPs often differ per computer.
 
-## Compatibility
+## Fixture library tip
 
-Very old save formats may not load. In that case, start a **New Project** and re-import fixtures (**Load DB**, **Import From File**, or **Search For Fixture Online**).
+You can also manage a default fixture database separately (**Load / Save fixture database** style actions in the UI). For most users, keeping the project’s `.cfx` beside the `.cap` is enough. See [Community fixture library](Community-Fixture-Library) for shared definitions.
+
+---
+
+## Next steps
+
+1. [The interface](The-Interface)  
+2. [Connections](Connections)  
+3. [DMX setup](DMX-Setup)  

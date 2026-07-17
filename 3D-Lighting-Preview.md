@@ -1,49 +1,58 @@
 # 3D lighting preview
 
-Open **Lighting 3D** from the menu to see a **live 3D view** of your rig. Colors and brightness follow your show so you can check looks before or during rehearsal.
+A live **3D stage view** of your rig. Colors and brightness follow the show so you can check looks in rehearsal (and still use it while playing).
 
-You can also open the preview in its **own window** for a second monitor.
+## Open the preview
+
+From the app menu: **Extras → Open Lighting 3D Window (Alpha)**.
+
+It opens in its **own window** so you can park it on a second monitor. This feature is marked **Alpha**—useful, but expect ongoing polish.
+
+![3D lighting preview](Captivate_Lighting_3D.png)
 
 ## What you need first
 
-The preview works best when fixtures have a **3D model and emitters** set up on the Universe page:
+DMX still works without 3D setup. The preview looks best when fixture types have a simple **3D model and emitters**:
 
-1. Edit a fixture type.  
-2. Open **3D model & emitters** (Setup wizard).  
-3. Place **emitters** where light comes out of the fixture (LED pixels, lens, beam, etc.).
+1. Open [DMX setup](DMX-Setup) (**Universe** page).  
+2. Edit a fixture type.  
+3. Open **3D model & emitters** (setup wizard).  
+4. Place **emitters** where light leaves the fixture (lens, pixels, beam).
 
-This step is **optional** for sending DMX — it only affects the preview (and some placement tools).
+Place fixtures on the Universe stage map so their room positions match reality.
 
-See [DMX setup](DMX-Setup) for fixture types, **segments**, and the model wizard.
+## Move the camera
 
-## Moving the camera
+| Action | Result |
+|--------|--------|
+| **Drag** in the view | Orbit around the room |
+| **Scroll** | Zoom |
+| **Home** | Reset to the default camera |
 
-- **Drag** inside the preview to orbit around the room.  
-- **Scroll** to zoom in and out.  
-- Click **Home** to reset the default view.
+## Select and place fixtures
 
-## Selecting and placing fixtures
-
-- **Left-click** a light to select it in the app.  
+- **Left-click** a light to select it.  
 - **Left-click** empty space to hide the move/rotate tool.  
-- **Right-click** a light to show the tool for moving or rotating it in the room.
+- **Right-click** a light to move or rotate it in the room.
 
 ## Preview options
 
 | Option | Purpose |
 |--------|---------|
-| **Curtain** | Show or hide the backdrop behind the stage |
-| **Floor outline** | Outline of your dance floor area |
-| **Room** | Walls around the space — set width, depth, and height to match your venue |
+| **Curtain** | Show or hide a backdrop |
+| **Floor outline** | Outline of the dance floor / bounds |
+| **Room** | Walls—set width, depth, and height to match the venue |
 
-## Detached window
+## When the preview looks wrong
 
-Use the **pop-out** control on the preview page to run it on another display. The main app stays responsive while the preview updates.
+- Emitters missing or on the wrong segment of a multi-pixel fixture  
+- Fixture position / rotation wrong on the Universe stage map  
+- WebGL unavailable on the machine (Captivate shows a fallback; DMX still works)
 
-## When preview looks wrong
+---
 
-- Confirm the fixture type has emitters placed on the correct **segments** (for multi-pixel fixtures).  
-- Check fixture **position and rotation** on the Universe stage map.  
-- If WebGL is unavailable on your system, Captivate shows a fallback message — DMX output still works.
+## Next steps
 
-Next: [DMX setup](DMX-Setup), [Light scenes and splits](Light-Scenes-and-Splits).
+1. [DMX setup](DMX-Setup) — fix models and stage positions  
+2. [Light scenes and splits](Light-Scenes-and-Splits) — program the looks you are previewing  
+3. [Movers](Movers) — if you use moving heads  

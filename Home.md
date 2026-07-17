@@ -1,32 +1,44 @@
 # Captivate 2 Wiki
 
-**Captivate 2** is a visual and lighting synth: live DMX, visuals, and laser control synchronized to music. This wiki covers setup and day-to-day use for **version 1.1.1** and later on the Main branch.
+**Captivate 2** turns music into light and visuals. You patch fixtures once, build looks as **light scenes**, and run them live with DMX, optional LED (WLED), visuals, and laser—synced to tempo and audio.
+
+This wiki is written for operators setting up a new install. It matches current Captivate 2 releases from [GitHub Releases](https://github.com/NicholasTracy/captivate-2/releases/latest).
 
 ## Download
 
-Installers for Windows, macOS, and Linux: [Latest release](https://github.com/NicholasTracy/captivate-2/releases/latest)
+Installers for **Windows**, **macOS**, and **Linux**:
 
-## Quick start
+→ [Latest release](https://github.com/NicholasTracy/captivate-2/releases/latest)
 
-1. [Getting started](Getting-Started) — install, play/stop, master, blackout  
-2. [The interface](The-Interface) — sidebar pages and status bar  
-3. [Saving projects](Saving-Projects) — project files, autosave, recent shows  
-4. [DMX setup](DMX-Setup) — fixtures, universes, stage layout, 3D models  
-5. [Connections](Connections) — USB DMX, Art-Net, MIDI, Ableton Link  
-6. [Audio input](Audio-Input) — music analysis, beat clock, energy meter  
-7. [Light scenes and splits](Light-Scenes-and-Splits) — scenes, **auto scene**, groups  
-8. [Modulation](Modulation) — motion effects (LFOs)  
-9. [Visual scenes](Visual-Scenes) — visualizers synced to lighting  
-10. [MIDI and keyboard](MIDI-and-Keyboard) — mapping controls  
-11. [Mixer and live control](Mixer-and-Live-Control) — manual DMX overrides  
-12. [3D lighting preview](3D-Lighting-Preview) — live 3D rig view  
+On macOS, pick the **arm64** DMG for Apple Silicon or the **x64** DMG for Intel Macs. Details are in [Getting started](Getting-Started).
 
-## Optional features
+## First-time path (do this in order)
 
-- [WLED](WLED) — network LED controllers on the LED page  
-- [Community fixture library](Community-Fixture-Library) — browse and share fixture definitions online  
-- [Remote control (LAN)](Remote-Control-LAN) — phone/tablet UI on the same network  
-- [Troubleshooting](Troubleshooting) — common fixes  
+1. [Getting started](Getting-Started) — install, open Captivate, create a project  
+2. [Saving projects](Saving-Projects) — understand `.cap` + `.cfx` files  
+3. [The interface](The-Interface) — where things live on screen  
+4. [Connections](Connections) — turn on DMX / MIDI / Link  
+5. [DMX setup](DMX-Setup) — add fixtures and patch them  
+6. [Community fixture library](Community-Fixture-Library) — download fixture definitions if you need them  
+7. [Light scenes and splits](Light-Scenes-and-Splits) — build your first looks  
+8. [Audio input](Audio-Input) — optional, for beat and energy-driven looks  
+9. [Modulation](Modulation) — add motion (LFOs) to scenes  
+10. [Mixer and live control](Mixer-and-Live-Control) — check channels and emergency controls  
+
+## When you need more
+
+| Topic | Page |
+|-------|------|
+| Map knobs and keys | [MIDI and keyboard](MIDI-and-Keyboard) |
+| Visualizers | [Visual scenes](Visual-Scenes) |
+| Stage preview | [3D lighting preview](3D-Lighting-Preview) |
+| Moving heads | [Movers](Movers) |
+| Fog / haze / FX | [Atmospherics](Atmospherics) |
+| Network LEDs | [WLED](WLED) |
+| Laser | [Laser](Laser) |
+| Phone / tablet UI | [Remote control (LAN)](Remote-Control-LAN) |
+| Picture gallery | [Screenshots](Screenshots) |
+| Something broken | [Troubleshooting](Troubleshooting) |
 
 ## Community
 
@@ -36,4 +48,4 @@ Installers for Windows, macOS, and Linux: [Latest release](https://github.com/Ni
 
 ## Developers
 
-See the [README](https://github.com/NicholasTracy/captivate-2/blob/Main/README.md) for clone, build, and CI release instructions.
+Build and release notes live in the [project README](https://github.com/NicholasTracy/captivate-2/blob/Main/README.md).

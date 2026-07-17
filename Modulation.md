@@ -1,44 +1,43 @@
 # Modulation
 
-Modulation is how Captivate **animates** your lights over time — like automatic waves on a synthesizer.
+Modulation adds **motion** to a light scene—smooth pulses, chases, audio-reactive wobble—without rewriting the whole look by hand.
 
-## Motion effects
+You usually work on this from the **Light Scenes** page. Active modulators appear as small panels (often with a **waveform graph**) above or beside the splits.
 
-On the **Modulation** page, the **motion effects** section (above splits) lists LFOs and other sources. Each can target parameters on splits (depth, timing, beat sync, etc.).
+## What a modulator is
 
-Typical workflow:
+Think of each modulator as a repeating shape (an LFO) that pushes a parameter up and down:
 
-1. Create or select a **motion effect** (+ button).  
-2. Pick a **shape** (sine, ramp, random, music-linked, …).  
-3. Connect it to parameters on a split (hue, position, intensity, …).  
-4. Drag the **graph** to shift timing; use shape sliders to fine-tune.
+- **Shape** — sine, square, saw, and similar  
+- **Rate** — how fast it moves (often in beats)  
+- **Amount / skew / width** — how strong or asymmetric the motion feels  
+- **Target** — which split parameter it drives (for example brightness or saturation)
 
-Click the **?** help on the motion effects header for a full walkthrough.
+## How to add motion (typical steps)
 
-## Beat sync
+1. Open **Light Scenes** and select the scene you want to move.  
+2. Find **Add modulator** / **+** near the modulator row (top-center of the page on many layouts).  
+3. Choose a waveform and a musical **rate** (for example every 1 bar, 1/2 note).  
+4. Route it to a **split parameter** (the UI lists available targets).  
+5. Press **Play** on the status bar so the beat clock runs—many modulators need transport playing to advance.
 
-Transport **BPM** and **beat position** (from internal clock, Link, MIDI clock, or audio beat clock) drive beat-aligned motion. Press **Play** during rehearsal so beat-synced effects match the show.
+## Tips that keep gigs calm
 
-See [Connections](Connections) and [Audio input](Audio-Input) for tempo sources.
+- Start with **one** modulator on brightness before stacking many.  
+- Prefer beat-synced rates so looks stay musical when BPM changes.  
+- If nothing moves: confirm **Play** is on, the scene is active, Master is up, and the modulator is assigned to a parameter that your fixtures actually use.
 
-## Music-linked motion
+## Modulation vs the mixer
 
-Some shapes follow **live audio** (energy or onsets). Turn **Audio mode** on in the audio menu so the engine hears your music.
+| Tool | Use it when… |
+|------|----------------|
+| **Modulation** | You want repeating / music-linked motion inside a scene |
+| **Mixer** | You need a raw channel override right now ([Mixer](Mixer-and-Live-Control)) |
 
-## Randomization
+---
 
-**Randomizer** controls (where shown on a split) can add variation to parameters. Use **Undo** if an experiment goes wrong.
+## Next steps
 
-## Modulation vs mixer
-
-| | Motion effects | Mixer |
-|---|----------------|--------|
-| Purpose | Musical, automated scene animation | Manual per-channel DMX |
-| Affects | Scene parameters → engine → DMX | Raw channel values |
-| Best for | Looks, motion, color evolution | Testing one dimmer, quick fix |
-
-## Per-split MIDI
-
-MIDI mappings are per **split** for base parameters. Map the same knob on each split if you need independent control.
-
-See [MIDI and keyboard](MIDI-and-Keyboard).
+1. [Mixer and live control](Mixer-and-Live-Control) — verify channels live  
+2. [MIDI and keyboard](MIDI-and-Keyboard) — map modulator controls  
+3. [Visual scenes](Visual-Scenes) — optional synced visuals  

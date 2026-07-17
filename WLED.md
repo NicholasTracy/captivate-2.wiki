@@ -1,24 +1,40 @@
 # WLED
 
-Captivate can drive **WLED** LED controllers on your network alongside your DMX rig. WLED is set up from the **LED** sidebar page (enable **LED** from the menu if you do not see it).
+Drive **WLED** LED controllers on your network with the same light scenes and modulation as your DMX rig.
 
-![WLED fixture and controller setup](Captivate_WLED.png)
+## Enable the LED page
+
+1. Open the app menu **Extras → Enable WLED Feature**.  
+2. An **LED** button appears in the **left sidebar** (often amber).  
+3. Click it to open the LED layout editor.
+
+![WLED / LED layout](Captivate_WLED.png)
+
+This preference is stored with your project’s GUI settings—re-enable it if a loaded show hides the page.
 
 ## Add a WLED controller
 
-1. Open **LED** in the sidebar.  
-2. Add or edit an LED fixture definition.  
-3. Set the **WLED host** (mDNS name such as `wled.local` or an IP address). Use **search** to scan the local network for controllers.  
-4. Configure pixel routing (segments, channels per pixel, universe mapping) to match how the controller is wired.  
-5. Place LED fixtures on the stage map like DMX fixtures so scenes and splits can target them.
+1. On the **LED** page, add or edit an **LED pixel fixture**.  
+2. Choose **Select WLED Host**:
+   - Use **search / scan** to find controllers on the LAN, or  
+   - Type an IP or hostname (for example `wled.local`).  
+3. Match pixel count, segments, and channel layout to how the controller is wired (confirm in the WLED app first).  
+4. Place the LED fixture on the stage map and give it **groups**, just like DMX fixtures.
 
-## With light scenes
+## Use with light scenes
 
-Once configured, WLED output follows the same **light scenes**, **splits**, and **modulation** as your DMX fixtures. Assign **groups** on LED fixtures so splits can include or exclude them.
+Once set up, WLED follows the same [light scenes](Light-Scenes-and-Splits), [modulation](Modulation), and groups as the rest of the show. Include LED groups in splits when those strips should take a look; leave them out when they should stay dark.
 
 ## Tips
 
-- Keep the WLED controller on the same LAN as the show computer for reliable discovery.  
-- Confirm the controller’s LED count and segment layout in the WLED app before mapping channels in Captivate.  
+- Keep controllers on the **same LAN** as the show computer.  
+- Guest Wi‑Fi and client isolation often break discovery.  
+- USB DMX and Art-Net still use [Connections](Connections); WLED is network LED, not a classic DMX universe patch.
 
-Related: [DMX setup](DMX-Setup) for universes and addressing, [Connections](Connections) for USB DMX and Art-Net output.
+---
+
+## Next steps
+
+1. [Light scenes and splits](Light-Scenes-and-Splits) — put LED groups into splits  
+2. [DMX setup](DMX-Setup) — if you also run conventional fixtures  
+3. [Troubleshooting](Troubleshooting) — if discovery fails  

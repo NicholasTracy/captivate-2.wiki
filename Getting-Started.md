@@ -1,71 +1,94 @@
 # Getting started
 
-## Install
+This page walks you from download to a first working light. Follow the steps in order.
 
-1. Download the installer for your OS from [Releases](https://github.com/NicholasTracy/captivate-2/releases/latest).  
-2. Run the installer (Windows `.exe`, macOS `.dmg`, Linux `.AppImage`).  
-3. On first launch, allow firewall access if you plan to use **Art-Net** or **LAN remote control**.
+## 1. Download the right installer
 
-### macOS first launch
+Open the [latest release](https://github.com/NicholasTracy/captivate-2/releases/latest) and pick your platform:
 
-Captivate may not be notarized yet. If macOS blocks the app, right-click **Captivate 2** in Applications → **Open**, or allow it under **System Settings → Privacy & Security**.
+| Your computer | File to download |
+|---------------|------------------|
+| **Windows** | `Captivate.2.Setup.<version>.exe` |
+| **Linux** | `Captivate.2-<version>.AppImage` |
+| **Mac (Apple Silicon — M1/M2/M3/M4…)** | `Captivate.2-<version>-arm64.dmg` |
+| **Mac (Intel)** | `Captivate.2-<version>-x64.dmg` |
 
-## New project or open a show
+**How to check your Mac:** Apple menu → **About This Mac**.  
+If it says **Chip: Apple M…**, use **arm64**. If it says **Processor: Intel…**, use **x64**.
 
-Use the **File** menu:
+## 2. Install
 
-| Action | What it does |
-|--------|----------------|
-| **New Project…** | Name your show, pick a save location, optional starter template |
-| **Open…** | Open an existing `.cap` project file |
-| **Recent Projects** | Jump back to shows you opened recently |
-| **Save** / **Save As…** | Save your work (see [Saving projects](Saving-Projects)) |
+### Windows
+Run the setup `.exe` and follow the prompts. Launch **Captivate 2** from the Start menu or desktop shortcut.
 
-Captivate can **autosave** in the background while you work. Still save manually before a gig.
+### Linux
+Make the AppImage executable, then run it (or use your distro’s AppImage helper).
 
-## First launch checklist
+### macOS
+Captivate 2 is **not** Apple-notarized, so macOS will warn you the first time. That is expected.
 
-| Step | Where | What to do |
-|------|--------|------------|
-| 1 | **Connections** (status bar ethernet icon) | Enable your **USB DMX** adapter and set **universe count** |
-| 2 | **Universe** (sidebar) | Add **fixture types** and place **fixtures** on the stage |
-| 3 | **Modulation** (sidebar) | Pick a **light scene**, assign **groups** to **splits**, adjust parameters |
-| 4 | Status bar | Press **Play**, raise **Master**, confirm **dmx** indicator is green |
+1. Open the `.dmg` and drag **Captivate 2** into **Applications**.  
+2. Eject the DMG.  
+3. In **Applications**, **right-click** Captivate 2 → **Open** (do not double-click the first time).  
+4. Click **Open** when macOS says it cannot verify the developer.
 
-## Transport and master
+If it still blocks you: **System Settings → Privacy & Security → Open Anyway**.  
+Full recovery steps (including “damaged and can’t be opened”): [macOS install guide in the repo](https://github.com/NicholasTracy/captivate-2/blob/Main/docs/MACOS-INSTALL.md).
 
-The **status bar** controls timing and overall output:
+## 3. Create a project
 
-- **Play / Stop** — starts or stops the show clock. While **stopped**, motion freezes but you can still adjust the mixer, patch fixtures, and use connections.  
-- **Tap tempo** — sets BPM from taps.  
-- **BPM** — manual tempo; can follow MIDI clock or audio beat clock when those are enabled.  
-- **Beat meter** — shows where you are in the bar.  
-- **Master** — global brightness for lighting. Keep this up during a show.  
-- **Blackout** — instant full lighting blackout (separate from master).
+When Captivate opens, use the top menu:
 
-## Status indicators
+1. **File → New Project…**  
+2. Choose **Empty Project** (blank) or **Default Scenes** (starter looks already built).  
+3. Pick a folder and a name. Captivate writes two files side by side (see [Saving projects](Saving-Projects)).
 
-Small squares on the right of the status bar:
+![New project dialog](Captivate_New_Project.png)
 
-| Label | Green | Amber (DMX only) | Red |
-|-------|-------|------------------|-----|
-| **dmx** | USB adapter open and sending | Enabled but port not open | Nothing enabled |
-| **midi** | At least one MIDI input connected | — | No MIDI |
-| **link** | Ableton Link enabled | — | Link off |
+You can also **File → Load Project…** to open an existing `.cap` show, or use **Recent Projects**.
 
-Hover each indicator for a short explanation.
+## 4. First-run checklist
 
-## Audio
+Do these in order. You do **not** need every feature on day one.
 
-Click the **music note** icon for input device, gain, beat clock, and energy settings. See [Audio input](Audio-Input).
+| Step | Where to click | What you should see / do |
+|------|----------------|---------------------------|
+| **A. Turn on DMX** | Top status bar → **network / ethernet-style** icon (opens **Connections**) | Turn on your USB DMX adapter. Set **Universe Count** if you use more than one universe. Close the dialog. The small **dmx** indicator on the right of the status bar should turn **green** when output is live. |
+| **B. Patch fixtures** | Left sidebar → **Universe** (often a grid / fixture icon) | Add fixture types, then place fixtures on the stage and set their DMX start address. Details: [DMX setup](DMX-Setup). If you need a definition you do not have yet: [Community fixture library](Community-Fixture-Library). |
+| **C. Make a look** | Left sidebar → **Light Scenes** (lightbulb-style icon) | Select or create a scene. Assign fixture **groups** to **splits**. Raise scene intensity. Details: [Light scenes and splits](Light-Scenes-and-Splits). |
+| **D. Go live** | Status bar | Press **Play** (transport). Raise **Master** (tall fader, usually lower-left). Confirm fixtures respond. Keep **Blackout** off unless you intend to kill output. |
 
-## Undo
+Optional next: click the **music note** on the status bar to pick an audio input for beat / energy ([Audio input](Audio-Input)), then add motion with [Modulation](Modulation).
 
-**Undo / Redo** in the status bar applies to scene and DMX layout edits (not every live slider movement).
+## What the status bar is for
+
+Across the **top** of the main window you will usually find:
+
+- **Save / Load** icons — project files  
+- **Undo / Redo** — scene and patch edits (not every live fader nudge)  
+- **Stop / Play** and **TAP** — show clock and tempo tapping  
+- **BPM** number — current tempo  
+- A long **beat / progress** strip  
+- Small status squares on the **right**: **dmx**, **midi**, **link** (hover for a tip)  
+- Icons for **Connections**, **settings**, and related menus  
+
+Across the **bottom**: a status message (for example “All is well”) and **BLACKOUT**. **MASTER** is typically a tall fader on the far left.
+
+| Control | Plain meaning |
+|---------|----------------|
+| **Play / Stop** | Starts or freezes the show clock. While stopped you can still patch and mix. |
+| **Tap** | Tap along with the music to set BPM. |
+| **Master** | Overall lighting level. Keep it up during a show. |
+| **Blackout** | Instant full lighting blackout. |
+
+## Firewall note
+
+If you use **Art-Net** or **LAN remote**, allow Captivate through the firewall when your OS asks.
+
+---
 
 ## Next steps
 
-- [Saving projects](Saving-Projects) — how files are stored  
-- [DMX setup](DMX-Setup) — build your rig  
-- [Connections](Connections) — output and sync  
-- [Light scenes and splits](Light-Scenes-and-Splits) — programming looks and auto scene  
+1. [Saving projects](Saving-Projects) — how your show is stored on disk  
+2. [The interface](The-Interface) — sidebar pages and windows  
+3. [Connections](Connections) — finish DMX / MIDI / Link setup  

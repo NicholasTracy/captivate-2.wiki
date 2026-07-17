@@ -1,79 +1,59 @@
 # Connections
 
-Open **Connections** from the status bar (ethernet icon).
+Open **Connections** from the **top status bar** (network / ethernet-style icon on the right). A dialog appears over the main window titled **Connections**, with columns for DMX, Art-Net, MIDI, Ableton Link, and Remote control.
 
 ![Connections dialog](Captivate_Connections_Dialog.png)
 
-## DMX (USB)
+## DMX (USB adapters)
 
-Captivate lists compatible **FTDI USB DMX** interfaces (product id `6001`, typical Enttec/Open DMX family and many clones).
+1. Set **Universe Count** to how many universes your show uses (1–16).  
+2. Click your adapter in the list to enable it (it should look selected / active).  
+3. Assign each enabled adapter a **Universe** number.  
+4. If you use **Open DMX USB**, set its refresh rate when that control appears.  
+5. If an FTDI-style adapter is not detected correctly, try the **USB Pro protocol** toggle for that device.
 
-1. Plug in the adapter.  
-2. In **DMX**, click your device row to **enable** it (border = enabled).  
-3. Set **Universe** for that adapter (which universe number it outputs).  
-4. Confirm the status bar **dmx** square is **green** (not just amber).
+When output is healthy, the small **dmx** indicator on the status bar turns **green**.
 
-![Connections with DMX and MIDI devices enabled](Captivate_Connections_With_Devices.png)
-
-### Status dot on the device row
-
-| Color | Meaning |
-|-------|---------|
-| Green | Port open; DMX sending |
-| Amber | Enabled but not connected (driver, cable, or port in use) |
-| Red | Disabled |
-
-### USB Pro protocol
-
-Enable **USB Pro protocol** for adapters that use Enttec USB Pro framing but do not respond to auto-detect (common clones). Leave off for genuine Open DMX if auto-detect works.
-
-### Open DMX refresh rate
-
-When an Open DMX device is present, adjust **Open DMX refresh rate** (Hz) if you need smoother or lighter USB traffic.
+![Connections with devices enabled](Captivate_Connections_With_Devices.png)
 
 ## Art-Net
 
-For Ethernet nodes:
+For each universe you want on the network, type the destination IP (for example `192.168.1.50`). Leave a universe blank to turn Art-Net off for that universe.
 
-1. Set **Universe count** if you use more than one universe.  
-2. Under **Art-Net**, enter the target **IP per universe**.  
-3. Art-Net sends in parallel with USB — route universes so the same channel is not driven twice by mistake.
+Allow Captivate through the firewall if Windows/macOS prompts you.
 
 ## MIDI
 
-1. Connect MIDI interfaces; devices appear under **MIDI**.  
-2. Click a device to **enable** it.  
-3. Optional: **Drive BPM from MIDI clock** — master tempo follows MIDI timing clock from enabled inputs.  
-4. Use [MIDI and keyboard](MIDI-and-Keyboard) to assign knobs and buttons to controls.
+Click MIDI ports in the list to enable them for control and (optionally) tempo.
 
-**Note:** MIDI clock and **audio beat clock** cannot both be on. Enabling one turns the other off.
+When at least one input is on, you can enable **MIDI clock → BPM** with the toggle under the MIDI section. See [MIDI and keyboard](MIDI-and-Keyboard).
 
 ## Ableton Link
 
-Turn **Ableton Link** on to share **tempo and beat position** with other Link apps on the same network (Ableton Live, other Link-enabled tools).
+Use the **Ableton Link** switch to join a shared tempo with Link-compatible apps on the same network. This is network sync, not a MIDI cable.
 
-- The **link** indicator on the status bar turns green when Link is on.  
-- The Link button in the status bar shows whether Link is on and how many other apps are connected.  
-- Optional **start/stop sync** shares play and stop with Link peers when enabled.
+The status bar **link** indicator turns green when Link is on.
 
-When Link is off, Captivate still runs its own internal clock — Link is not required for shows.
+## Tempo priority (simple rule)
 
-### Tempo priority (what drives BPM)
+Captivate can follow several tempo sources. In practice:
 
-Captivate keeps one master clock. These sources can **set** the tempo:
-
-| Priority | Source | When |
-|----------|--------|------|
-| 1 | **MIDI clock** | “Drive BPM from MIDI clock” is on and clock is arriving |
-| 2 | **Audio beat clock** | On in the audio menu, with beats detected |
-| 3 | **Link peers / manual** | Link session tempo, BPM slider, or tap tempo |
-
-See [Audio input](Audio-Input) for beat clock and energy settings.
-
-## Universe count
-
-**Universe count** sets how many universes are available for routing, Art-Net rows, and mixer navigation. Set it to at least the highest universe number used by any fixture.
+1. If **MIDI clock BPM** is on and clock is arriving, that can drive BPM.  
+2. Else if **Ableton Link** is on, Link can drive tempo.  
+3. Else you can use **audio beat clock** ([Audio input](Audio-Input)) or tap / type BPM manually.
 
 ## Remote control
 
-See [Remote control (LAN)](Remote-Control-LAN).
+The **Remote control** section starts a small web server for phones/tablets on your LAN. Details: [Remote control (LAN)](Remote-Control-LAN).
+
+## Close the dialog
+
+Use **Close** at the bottom right, or the dialog’s close control. Your choices stay applied.
+
+---
+
+## Next steps
+
+1. [DMX setup](DMX-Setup) — patch fixtures  
+2. [Community fixture library](Community-Fixture-Library) — if you need fixture definitions  
+3. [Audio input](Audio-Input) — optional, after lights respond  

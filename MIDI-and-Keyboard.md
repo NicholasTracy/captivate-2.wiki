@@ -1,43 +1,57 @@
 # MIDI and keyboard
 
+Map knobs, pads, and keys so you can run Captivate without staring at the mouse during a show.
+
+## Before you map
+
+1. Open [Connections](Connections) (network icon on the status bar).  
+2. Enable at least one **MIDI** input in the list.  
+3. Close Connections.
+
 ## MIDI mapping mode
 
-1. Enable at least one device under **Connections → MIDI**.  
-2. Click the **piano icon** on the status bar (turns highlighted when active).  
-3. Green overlays appear on mappable controls.  
-4. Click a control, then move a **MIDI CC** or press a **note** to assign.
+1. Click the **piano** icon on the **top status bar**. It highlights when mapping mode is on.  
+   - If no MIDI device is enabled, Captivate opens Connections instead—turn a port on, then try again.  
+2. **Green overlays** appear on controls you can map.  
+3. Click the control you want, then move a **MIDI CC** or press a **note** on your controller.  
+4. Click the piano icon again to leave mapping mode.
 
 ### Sliders and pads
 
-- **CC** — absolute or relative (toggle in overlay for encoders).  
-- **Notes** — hold/toggle modes and velocity options for note mappings.  
-- **XY pads** — top/bottom or labeled regions for X vs Y (and per-split).  
+- **CC** — usual choice for faders and knobs. Some overlays let you pick absolute vs relative (helpful for endless encoders).  
+- **Notes** — good for buttons; overlays may offer hold / toggle and velocity options.  
+- **XY pads** — map X and Y (or pad regions) separately when the overlay shows those options.
 
-### Buttons
+### Buttons and pages
 
-Buttons (scenes, auto, blackout, sidebar pages) accept note or CC threshold triggers.
+Scene buttons, auto scene, blackout, and even **sidebar pages** can take note or CC triggers so a hardware surface can jump pages for you.
 
-### Per-split parameters
+### Per-split tip
 
-Base parameters (`hue`, `x`, `y`, `width`, etc.) are stored **per split index**. Map split 0 on one split’s controls, then select split 1 and map again for independent control.
+Many split parameters (hue, position, width, …) are stored **per split**. Map controls while the split you care about is selected, then select the next split and map again if you need independent hands-on control.
 
-## Clearing mappings
+## Clear a mapping
 
-While in MIDI mode, assigned controls show their MIDI input. Use the **X** on the overlay to clear a mapping.
+In MIDI mapping mode, open the control’s overlay and use **X** (or the clear control) to remove the assignment.
 
 ## Keyboard shortcuts
 
 Separate from MIDI:
 
-- Open the **keyboard** menu button on the status bar to edit **keyboard chords**.  
-- **Keyboard learn mode** (when available) assigns keys instead of MIDI while overlays are visible.
+1. Click the **keyboard** icon on the status bar.  
+2. Use **Assign keys** / learn mode when available.  
+3. Overlays work much like MIDI learn—click a control, then press the key chord.
 
-Shortcuts can trigger the same actions as MIDI buttons (scene select, tap tempo, etc.).
+Typical uses: scene select, tap tempo, blackout, page switches.
 
-## MIDI clock
+## MIDI clock (tempo)
 
-In **Connections**, enable **MIDI clock → BPM** to follow `0xF8` timing clock from enabled MIDI inputs for master tempo.
+In **Connections → MIDI**, turn on **Drive BPM from MIDI clock** when your controller or DAW sends timing clock. Captivate then follows that tempo instead of audio beat clock. Prefer **one** main tempo source (MIDI clock, Ableton Link, or audio)—see [Connections](Connections).
 
-## Sidebar page MIDI
+---
 
-Sidebar icons can be mapped to switch pages (Universe, Modulation, Mixer, etc.) for hardware surface layouts.
+## Next steps
+
+1. [Mixer and live control](Mixer-and-Live-Control) — verify mapped faders  
+2. [Light scenes and splits](Light-Scenes-and-Splits) — map scene buttons  
+3. [Remote control (LAN)](Remote-Control-LAN) — optional phone/tablet UI (mapping stays on the PC)  

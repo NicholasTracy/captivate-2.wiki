@@ -1,43 +1,52 @@
 # Mixer and live control
 
-## Mixer page
+Use the mixer when you need **raw DMX channel control**—to test a fixture, fix one channel during rehearsal, or confirm an address is correct.
 
-![DMX mixer — per-channel control for the active universe](Captivate_DMX_Mixer.png)
+## Open the mixer
 
-The **Mixer** shows raw **DMX channels** for the selected **universe** — useful for:
+Click the **Mixer** icon in the **left sidebar** (bar-chart style; tooltip often says something like “Live DMX channel overrides”).
 
-- Verifying output reaches a fixture  
-- Manually overriding a single channel  
-- Debugging addressing mistakes  
+The page header reads **DMX Out**. You will see a row of channel faders for the **active universe**.
 
-Navigate universes from mixer controls when you run multiple universes.
+![DMX mixer — per-channel control](Captivate_DMX_Mixer.png)
 
-### Overwrite mode
+## What you can do here
 
-Mixer supports **overwrite** values that sit on top of scene output until cleared. Use for quick fixes during rehearsal.
+| Control | What it does |
+|---------|----------------|
+| **Universe ← / →** | Switch which universe’s channels you are looking at (count comes from [Connections](Connections)) |
+| **All channels** | Show all 512 channels, or only channels used by patched fixtures |
+| **Reset** | Clear your manual overrides on that universe so scenes take over again |
+| **Channel faders** | Drag to override a value on top of scene output |
 
-### Works while stopped
+Overrides stay until you **Reset** them or change them back. Use them for quick fixes—not as your main programming tool.
 
-You can use the mixer even when transport is **stopped** — handy for focusing a fixture or testing a dimmer without running the full show clock.
+## Master and Blackout (not on this page)
 
-## Blackout
+These live on the **left edge / bottom** of the main window (see [Getting started](Getting-Started)):
 
-**Blackout** (status bar) forces lighting output off regardless of scenes. Use for intermission or emergencies. The bottom status strip shows **BLACKOUT ACTIVE** when on.
+| Control | Meaning |
+|---------|---------|
+| **Master** | Overall lighting level for the whole show |
+| **Blackout** | Instantly zeros lighting output (emergency / intermission) |
 
-## Master
+They are separate from mixer faders. Raise **Master** and leave **Blackout** off when you want lights on.
 
-**Master** scales overall lighting output. It is the main “fader” for the whole look during a show. Changes apply immediately.
+## Works while stopped
 
-## Live scene change
+You can use the mixer when transport is **stopped**. The show clock freezes, but Captivate still sends the current look—handy for focusing a fixture without running beat-driven motion.
 
-- Click scenes in the list during **Play** for beat-aligned changes.  
-- **Auto scene** rotates scenes on a schedule — see [Light scenes and splits](Light-Scenes-and-Splits).  
-- MIDI-mapped scene buttons are common for live performance.
+## During a live show
 
-## Mover follow override
+- Change **light scenes** from the scene list (or MIDI) while **Play** is on.  
+- Use the mixer only when you need a temporary channel override.  
+- If you use movers, optional **follow override** tools live on the [Movers](Movers) page.  
+- For fog / haze / FX emergency stop, see [Atmospherics](Atmospherics).
 
-When movers are present, optional **mover follow override** can force pan/tilt from a manual pad across selected groups — useful for busking without editing every scene.
+---
 
-## Emergency stop (atmospherics)
+## Next steps
 
-If configured, **emergency stop** blocks atmospherics output. Status messages will indicate when active.
+1. [MIDI and keyboard](MIDI-and-Keyboard) — map faders and scene buttons  
+2. [Visual scenes](Visual-Scenes) — optional synced visuals  
+3. [Troubleshooting](Troubleshooting) — if nothing lights up  
