@@ -13,6 +13,31 @@ Think of each modulator as a repeating shape (an LFO) that pushes a parameter up
 - **Amount / skew / width** — how strong or asymmetric the motion feels  
 - **Target** — which split parameter it drives (for example brightness or saturation)
 
+## Music-reactive shapes (Audio Energy & Audio Band)
+
+Two shapes follow live audio instead of a looping waveform:
+
+| Shape | Follows… | Good for |
+|-------|----------|----------|
+| **Audio Energy** | The shared **Energy** meter from the music-note menu | Whole-song intensity: brightness swells with the drop, washes that breathe with the section |
+| **Audio Band** | A **frequency slice** of the spectrum (kick, snare zone, hats, …) | Hit-synced pulses; the live graph often looks like an audio **envelope / waveform** of that band |
+
+**Setup order that stays sane**
+
+1. Get meters moving in [Audio input](Audio-Input) (gain, optional Advanced Music Energy).  
+2. Add a modulator, set shape to **Audio Energy** or **Audio Band**.  
+3. Assign it to a split parameter (often brightness).  
+4. Press **Play** so envelopes advance with the show clock.  
+5. Tune that modulator’s sliders (Threshold / Max / Attack / …).
+
+Full block diagrams and plain-English slider tables live on [Audio input](Audio-Input#block-diagram-audio-energy-modulator-light-scenes) (Energy meter + both modulator paths).
+
+**Quick difference**
+
+- **Advanced Music Energy** (music-note menu) changes the show-wide Energy reading for everyone.  
+- **Audio Energy** modulator sliders only change how *this* modulator maps that reading.  
+- **Audio Band** ignores the Energy meter’s Advanced sliders and listens to its own Low/High cutoffs instead.
+
 ## How to add motion (typical steps)
 
 1. Open **Light Scenes** and select the scene you want to move.  
