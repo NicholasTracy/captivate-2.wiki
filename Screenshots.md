@@ -85,9 +85,3 @@ Visualizer streaming / NDI output settings
 3D stage lighting preview
 
 ![3D lighting preview](Captivate_Lighting_3D.png)
-
-## Laser
-
-Laser control window
-
-![Laser](Captivate_Laser.png)
