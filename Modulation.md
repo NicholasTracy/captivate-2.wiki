@@ -52,6 +52,8 @@ Full block diagrams and plain-English slider tables live on [Audio input](Audio-
 - Prefer beat-synced rates so looks stay musical when BPM changes.  
 - If nothing moves: confirm **Play** is on, the scene is active, Master is up, and the modulator is assigned to a parameter that your fixtures actually use.
 
+**Color Organ** is a split block, not an LFO. It maps audio bands to color and position. See [Light scenes and splits](Light-Scenes-and-Splits).
+
 ## Modulation vs the mixer
 
 | Tool | Use it when… |

@@ -12,6 +12,8 @@
 ### Run your show
 - [Light scenes & splits](Light-Scenes-and-Splits)
 - [Modulation](Modulation)
+- [One-shots](One-Shots)
+- [Performance](Performance)
 - [Mixer & live control](Mixer-and-Live-Control)
 - [MIDI & keyboard](MIDI-and-Keyboard)
 - [Visual scenes](Visual-Scenes)
@@ -19,7 +21,6 @@
 - [Movers](Movers)
 - [Atmospherics](Atmospherics)
 - [WLED](WLED)
-- [Laser](Laser)
 
 ### More help
 - [Remote control (LAN)](Remote-Control-LAN)

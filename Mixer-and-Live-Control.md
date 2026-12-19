@@ -19,7 +19,7 @@ The page header reads **DMX Out**. You will see a row of channel faders for the 
 | **Reset** | Clear your manual overrides on that universe so scenes take over again |
 | **Channel faders** | Drag to override a value on top of scene output |
 
-Overrides stay until you **Reset** them or change them back. Use them for quick fixes—not as your main programming tool.
+Overrides stay until you **Reset** them or change them back. Use them for quick fixes—not as your main programming tool. Mixer overrides on unpatched addresses still go out in the DMX output, including when **All channels** is on.
 
 ## Master and Blackout (not on this page)
 

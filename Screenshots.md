@@ -52,7 +52,7 @@ Audio input, beat clock, and music energy settings
 
 ## Connections
 
-DMX, MIDI, Link, audio, and remote connections
+DMX, Art-Net, sACN, MIDI, OSC, Link, and remote connections
 
 ![Connections](Captivate_Connections_Dialog.png)
 
@@ -85,3 +85,15 @@ Visualizer streaming / NDI output settings
 3D stage lighting preview
 
 ![3D lighting preview](Captivate_Lighting_3D.png)
+
+## Performance pads
+
+Performance pads, sliders, and MIDI / keyboard assign
+
+![Performance pads](Captivate_Performance.png)
+
+## One-shots
+
+One-shot triggers over the current light scene
+
+![One-shots](Captivate_One_Shots.png)

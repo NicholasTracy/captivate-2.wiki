@@ -41,7 +41,8 @@ Manual **Save Project** is a full save of every project section Captivate knows 
 - Visual scenes (if you use them)  
 - Mixer state  
 - Connection-related settings saved with the show (including audio preferences)  
-- Laser project data (if you use laser)  
+- Performance pads / sliders and one-shots  
+- Visualizer streaming settings  
 
 Some things stay on the computer as **app preferences** (theme, recent list, etc.) and are not the whole show file.
 

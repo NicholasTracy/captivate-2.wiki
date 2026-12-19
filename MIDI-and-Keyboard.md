@@ -44,6 +44,10 @@ Separate from MIDI:
 
 Typical uses: scene select, tap tempo, blackout, page switches.
 
+## Performance pads
+
+The [Performance](Performance) page has its own **MIDI** and **Keys** buttons. Use those to assign pads and sliders. The status-bar piano / keyboard icons still map the rest of the app. Sidebar page buttons stay clickable during MIDI learn.
+
 ## MIDI clock (tempo)
 
 In **Connections → MIDI**, turn on **Drive BPM from MIDI clock** when your controller or DAW sends timing clock. Captivate then follows that tempo instead of audio beat clock. Prefer **one** main tempo source (MIDI clock, Ableton Link, or audio)—see [Connections](Connections).

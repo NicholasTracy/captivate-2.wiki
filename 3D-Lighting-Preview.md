@@ -1,6 +1,6 @@
 # 3D lighting preview
 
-A live **3D stage view** of your rig. Colors and brightness follow the show so you can check looks in rehearsal (and still use it while playing).
+A live **3D stage view** of your rig. Colors and brightness follow the show so you can check looks in rehearsal (and still use it while playing). Emitters glow and throw beams that follow fixture color and brightness.
 
 ## Open the preview
 
@@ -32,8 +32,10 @@ Place fixtures on the Universe stage map so their room positions match reality.
 ## Select and place fixtures
 
 - **Left-click** a light to select it.  
-- **Left-click** empty space to hide the move/rotate tool.  
-- **Right-click** a light to move or rotate it in the room.
+- **Left-click** empty space to hide the move/rotate gizmo.  
+- **Right-click** a light to show the gizmo. Drag arrows to move it, or rings to rotate fixed lights. Moving heads can be moved here; rotation stays locked.  
+- Press **Q** for move or **E** for rotate while the gizmo is visible.  
+- Gizmo moves write fixture location, so positions stick with the project and stay in sync with the Universe map.
 
 ## Preview options
 

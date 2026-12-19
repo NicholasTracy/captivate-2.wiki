@@ -16,7 +16,8 @@ Click the **Movers** icon in the **left sidebar** (camera / aim style; tooltip o
 |------|----------------|
 | **Aim pad** | Pan / tilt style control to point selected movers |
 | **Groups** | Which mover groups the page tools affect |
-| **Advanced** | Unlock calibration, corner / floor bounds, dance-floor map, mount upright vs hung, follow override |
+| **Upright / Hung** | Match how each head is installed so pan/tilt and pad guides stay correct |
+| **Advanced** | Unlock calibration, corner / floor bounds, dance-floor map, follow override |
 
 Start with the aim pad and groups. Open **Advanced** when you need calibration or floor limits.
 
@@ -26,7 +27,11 @@ Start with the aim pad and groups. Open **Advanced** when you need calibration o
 2. Place them on the stage map roughly where they sit in the room.  
 3. Open **Movers**, select that group, and use the pad to confirm pan/tilt directions feel right.  
 4. In **Advanced**, set **floor / corner bounds** so looks stay on the dance floor instead of walls.  
-5. Set mount style (**upright** vs **hung**) to match how the heads are installed.
+5. Set mount style (**Upright** vs **Hung**) to match how the heads are installed.
+
+## Free Aim pad guides
+
+On a light-scene mover split, the Free Aim pad shows **Pan Left / Center / Right / Rear** and tilt **Floor / Ceiling**, plus an elevation rail. Guides come from mover calibration and have soft detents. Upright: center is Ceiling, top and bottom are Floor. Hung swaps those. Aim right is stage right.
 
 ## Follow override (live)
 

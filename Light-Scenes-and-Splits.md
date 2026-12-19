@@ -4,9 +4,9 @@ Light scenes are your **looks**. Splits decide **which fixtures** a look control
 
 Open **Light Scenes** from the **left sidebar** (lightbulb-style icon). You will typically see:
 
-- A **vertical list of scenes** on the left (names like “Moonlight”, numbered rows)  
+- A **vertical list of scenes** on the left (starter names like “Cool Stage Wash”, numbered rows)  
 - **Modulators / LFOs** toward the top-center when the scene uses them  
-- **Split** panels below with groups, sliders, and sometimes a 2D pad  
+- **Split** panels below with groups, sliders, Color Organ, and 2D / depth pads  
 
 ![Light scenes, splits, and modulation pads](Captivate_Lighting_Scenes.png)
 
@@ -33,7 +33,11 @@ A scene can have one or more **splits**. Each split is a bucket:
 | **Groups** | Checkboxes or chips for group names from your patch |
 | **Brightness / color sliders** | Vertical or horizontal faders in the split panel |
 | **Position pad** | A dark square with a crosshair for mover / spatial aims |
+| **Z Depth pad** | Depth pad on splits, including when Add Params arms depth |
+| **Color Organ** | Maps audio bands to color and position (Left → Right, Right → Left, Center Out; with Z Depth, Front → Back / Back → Front) |
+| **Gobo / Prism / Focus** | Optics sliders when those maps live in split channels; can break out per fixture type |
 | **Width / Height / Feather** | Shape how broad the effect is |
+| **Absolute split ranges** | Nested maps and continuous leaves use absolute DMX min/max |
 
 If you see “No fixtures patched yet”, go back to [DMX setup](DMX-Setup).
 
@@ -49,7 +53,9 @@ When enabled, Captivate can change scenes for you (random, energy match, etc.). 
 
 ## Generate scenes
 
-Some builds include **Extras → Generate Scenes** (or similar) to create a bank of starter looks. Review them and delete what you do not need.
+**Extras → Generate Scenes…** builds a bank of starter looks for the patched rig. The generator follows the same look rules as a careful hand-built show: readable mover paths, gobo/prism craft, Color Organ, and music without stacking too many modulators. Review the bank and delete what you do not need.
+
+Generated one-shots are covered on [One-shots](One-Shots).
 
 ---
 

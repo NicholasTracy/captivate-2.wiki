@@ -1,6 +1,6 @@
 # Connections
 
-Open **Connections** from the **top status bar** (network / ethernet-style icon on the right). A dialog appears over the main window titled **Connections**, with columns for DMX, Art-Net, MIDI, Ableton Link, and Remote control.
+Open **Connections** from the **top status bar** (network / ethernet-style icon on the right). A dialog appears over the main window titled **Connections**. Scroll the dialog for every section: DMX, Art-Net, sACN, MIDI, OSC, Ableton Link, Pro DJ Link, and Remote control.
 
 ![Connections dialog](Captivate_Connections_Dialog.png)
 
@@ -22,6 +22,15 @@ For each universe you want on the network, type the destination IP (for example 
 
 Allow Captivate through the firewall if Windows/macOS prompts you.
 
+## sACN (E1.31)
+
+1. Turn on **Enable sACN**.  
+2. Set **Priority** (0–200; default 100) if another sender shares the network.  
+3. For each Captivate universe, set the **sACN universe** number. Leave the address as **multicast**, or type a unicast IP.  
+4. Turn **Send** off for a universe you do not want on sACN.
+
+Blank destination uses the universe multicast address on UDP port **5568**. Allow Captivate through the firewall.
+
 ## MIDI
 
 Click MIDI ports in the list to enable them for control and (optionally) tempo.
@@ -34,13 +43,22 @@ Use the **Ableton Link** switch to join a shared tempo with Link-compatible apps
 
 The status bar **link** indicator turns green when Link is on.
 
+## OSC
+
+Turn on **Listen for OSC** to receive control on the listen port (default **9000**). Turn on **Send OSC** to publish live `/captivate/…` state to the send host and port.
+
+## Pro DJ Link
+
+Captivate can follow Pioneer Pro DJ Link on the LAN. Checked CDJs that are playing set tempo and beat phase, including the pitch slider. If Link role is **Follow**, local tempo stays blocked — use **Full** or **Leader** when the CDJs should set the clock. This turns off MIDI clock in and audio beat clock.
+
 ## Tempo priority (simple rule)
 
 Captivate can follow several tempo sources. In practice:
 
-1. If **MIDI clock BPM** is on and clock is arriving, that can drive BPM.  
-2. Else if **Ableton Link** is on, Link can drive tempo.  
-3. Else you can use **audio beat clock** ([Audio input](Audio-Input)) or tap / type BPM manually.
+1. **Pro DJ Link**, when a checked CDJ is playing and Link role allows local tempo.  
+2. Else if **MIDI clock BPM** is on and clock is arriving, that can drive BPM.  
+3. Else if **Ableton Link** is on, Link can drive tempo.  
+4. Else you can use **audio beat clock** ([Audio input](Audio-Input)) or tap / type BPM manually.
 
 ## Remote control
 

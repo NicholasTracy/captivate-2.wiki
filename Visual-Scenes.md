@@ -12,8 +12,9 @@ Inside that window you typically find:
 
 - A list of **visual scenes**  
 - **Visualizer On / Off**  
-- Scene editor and live preview  
-- Optional projection / mapping tools  
+- **Projection Mapping On / Off** (mapping is shared across scenes)  
+- Layers, stacked effects, and camera effects  
+- Scene editor and live preview
 
 ## Build a visual look
 
@@ -23,6 +24,12 @@ Inside that window you typically find:
 4. Name scenes clearly so you can switch them mid-show.
 
 Visualizers often pull color / intensity cues from the **active light scene**, so it helps to get lighting roughly right first ([Light scenes and splits](Light-Scenes-and-Splits)).
+
+New projects include starter visual looks such as **Beat Grid + Bloom**, **Wash Bed**, **Metaball Drift**, **Rain Grid**, and **Tape Rings**. Layers can use Fit Screen, Fill Screen, Tile Image, animated images (GIF, WebP, APNG), screen capture, NDI, and USB cameras. Extra generators include color wash, gradient, noise, checkerboard, stripes, metaballs, Lissajous, fire, rain, rings, moire, waveform, smoke, grid, ripple, dots, and color bars. Layer blends include Subtract, Lighten, and Darken.
+
+## Projection mapping
+
+Turn **Projection Mapping On** in the visualizer window. Mapping lives on the visualizer and is shared across scenes. Use the tool ribbon to mirror, rotate, and transform the output.
 
 ## Auto visual scenes
 

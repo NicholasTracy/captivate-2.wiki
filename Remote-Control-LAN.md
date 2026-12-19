@@ -31,7 +31,8 @@ Optional **browser UI** for phones and tablets on the same network. The show com
 
 - Universe / fixture editor  
 - Full visualizer / Video editor  
-- Laser editor  
+- Performance pad layout editing  
+- One-shot bank editing  
 - Lighting 3D  
 - WLED / LED layout editor  
 - MIDI learn and keyboard shortcut editing  

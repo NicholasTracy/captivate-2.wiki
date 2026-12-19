@@ -53,7 +53,7 @@ Do these in order. You do **not** need every feature on day one.
 
 | Step | Where to click | What you should see / do |
 |------|----------------|---------------------------|
-| **A. Turn on DMX** | Top status bar → **network / ethernet-style** icon (opens **Connections**) | Turn on your USB DMX adapter. Set **Universe Count** if you use more than one universe. Close the dialog. The small **dmx** indicator on the right of the status bar should turn **green** when output is live. |
+| **A. Turn on DMX** | Top status bar → **network / ethernet-style** icon (opens **Connections**) | Turn on your USB DMX adapter, or enable **Art-Net** / **sACN** if you use a network node. Set **Universe Count** if you use more than one universe. Close the dialog. The small **dmx** indicator on the right of the status bar should turn **green** when output is live. |
 | **B. Patch fixtures** | Left sidebar → **Universe** (often a grid / fixture icon) | Add fixture types, then place fixtures on the stage and set their DMX start address. Details: [DMX setup](DMX-Setup). If you need a definition you do not have yet: [Community fixture library](Community-Fixture-Library). |
 | **C. Make a look** | Left sidebar → **Light Scenes** (lightbulb-style icon) | Select or create a scene. Assign fixture **groups** to **splits**. Raise scene intensity. Details: [Light scenes and splits](Light-Scenes-and-Splits). |
 | **D. Go live** | Status bar | Press **Play** (transport). Raise **Master** (tall fader, usually lower-left). Confirm fixtures respond. Keep **Blackout** off unless you intend to kill output. |
@@ -69,7 +69,7 @@ Across the **top** of the main window you will usually find:
 - **Stop / Play** and **TAP** — show clock and tempo tapping  
 - **BPM** number — current tempo  
 - A long **beat / progress** strip  
-- Small status squares on the **right**: **dmx**, **midi**, **link** (hover for a tip)  
+- Small status squares on the **right**: **midi**, **osc**, **dmx**, **link** (hover for a tip)  
 - Icons for **Connections**, **settings**, and related menus  
 
 Across the **bottom**: a status message (for example “All is well”) and **BLACKOUT**. **MASTER** is typically a tall fader on the far left.
@@ -83,7 +83,7 @@ Across the **bottom**: a status message (for example “All is well”) and **BL
 
 ## Firewall note
 
-If you use **Art-Net** or **LAN remote**, allow Captivate through the firewall when your OS asks.
+If you use **Art-Net**, **sACN**, or **LAN remote**, allow Captivate through the firewall when your OS asks.
 
 ---
 

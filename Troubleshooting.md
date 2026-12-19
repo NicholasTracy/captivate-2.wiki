@@ -23,6 +23,8 @@ On the **right** of the status bar, the small **dmx** square should turn **green
 
 Art-Net users: also confirm destination IPs and firewall allow rules.
 
+sACN users: turn on **Enable sACN** in Connections, confirm **Send** is on for the universe, and match the sACN universe number on the node. Multicast needs UDP **5568** allowed through the firewall.
+
 ## Lights do not move but the UI looks busy
 
 1. **Master** — raise it (tall fader, usually lower-left).  
@@ -53,6 +55,10 @@ See [Light scenes and splits](Light-Scenes-and-Splits) and [Audio input](Audio-I
 6. If you also use MIDI clock or Link for tempo, pick one main tempo source so they do not fight ([Connections](Connections)).
 
 **BPM range lock** (when audio beat clock is on): use the BPM control’s range dropdown on the status bar, or custom min/max in the audio menu, if detected tempo jumps between genres.
+
+## Linux starts but MIDI does nothing
+
+If the ALSA sequencer cannot be opened, Captivate still starts. MIDI stays unavailable until a sequencer is present.
 
 ## Ableton Link
 

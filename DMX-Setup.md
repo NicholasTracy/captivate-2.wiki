@@ -49,6 +49,8 @@ Groups are labels you attach to fixtures (and sometimes subfixtures). Light scen
 | Fog / haze / FX | Patch types with trigger/level channels, then [Atmospherics](Atmospherics) |
 | WLED strips | [WLED](WLED) (LED page—not classic DMX patch) |
 
+While a fixture channel or range is open, edited values go out **live** on every patched fixture of that type, then restore when editing ends.
+
 ## Check output
 
 1. [Connections](Connections) — DMX enabled, **dmx** green  
